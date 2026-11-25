@@ -13,6 +13,8 @@ import crypto from "node:crypto";
 import { fileURLToPath } from "node:url";
 import sharp from "sharp";
 import { agentListings, vaultreConfigured } from "./vaultre.mjs";
+import { siteHeader, siteFooter } from "./src/layout.mjs";
+import { buildContentPages } from "./src/pages.mjs";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const AGENT_EMAILS = ["sam.steel@raywhite.com", "brett.norris@raywhite.com"];
@@ -383,6 +385,8 @@ const replacements = {
   SCHEMA: schema(stats),
   FORM_SLOT: formSlot,
   FORM_SCRIPT: formScript,
+  SITE_HEADER: siteHeader({ overHero: true, logoSrc: "assets/raywhite-logo.png" }),
+  SITE_FOOTER: siteFooter(),
 };
 
 let html = template;
@@ -566,38 +570,7 @@ async function buildSoldPage(sold) {
 </style>
 </head>
 <body>
-<a id="top"></a>
-
-<nav class="mnav" id="mnav" aria-label="Mobile">
-  <button class="mnav__close" id="mclose" aria-label="Close menu">&times;</button>
-  <a href="/">Home</a>
-  <a href="/#about">About</a>
-  <a href="/#listings">For Sale</a>
-  <a href="/sold/" class="active">Sold</a>
-  <a href="/blog/">Blog</a>
-  <a href="/#contact">Contact</a>
-  <a href="tel:+642102269245" class="mnav__phone">021 0226 9245</a>
-</nav>
-
-<header class="site-header scrolled" id="header">
-  <div class="wrap">
-    <a href="/" class="brand" aria-label="Sam Steel &amp; Brett Norris, Ray White Manurewa">
-      <img class="brand-logo" src="../assets/raywhite-logo.png" alt="Ray White">
-      <span class="brand-txt">
-        <span class="name">Sam Steel &amp; Brett Norris</span>
-        <span class="sub">Ray White Manurewa</span>
-      </span>
-    </a>
-    <nav class="nav" aria-label="Primary">
-      <a href="/#about">About</a>
-      <a href="/#listings">For Sale</a>
-      <a href="/sold/" class="active">Sold</a>
-      <a href="/blog/">Blog</a>
-      <a href="/#contact" class="nav-cta">Get in Touch</a>
-    </nav>
-    <button class="burger" id="burger" aria-label="Open menu"><span></span><span></span><span></span></button>
-  </div>
-</header>
+${siteHeader({ active: "sold" })}
 
 <section class="page-hero index">
   <div class="page-hero__media"><img src="../assets/website-hero.jpg" alt="Sold properties in South Auckland"></div>
@@ -622,28 +595,13 @@ async function buildSoldPage(sold) {
     <p class="eyebrow" style="justify-content:center;color:rgba(255,255,255,.75)">Get in touch</p>
     <h2>Thinking about your <em>next move?</em></h2>
     <p>Sam and Brett offer honest, obligation-free appraisals across Wattle Downs, Manurewa, Hill Park, and South Auckland.</p>
-    <a href="/#contact" class="btn" style="background:var(--yellow);color:var(--near-black);border-color:var(--yellow)">Request an appraisal</a>
+    <a href="/appraisal" class="btn btn--yellow">Request an appraisal</a>
   </div>
 </section>
 
-<footer class="footer">
-  <div class="wrap">
-    <p>&copy; <span id="year">2026</span> Sam Steel &amp; Brett Norris, Ray White Manurewa. All rights reserved.</p>
-    <nav>
-      <a href="/">Home</a>
-      <a href="/sold/">Sold</a>
-      <a href="/blog/">Blog</a>
-      <a href="/#contact">Contact</a>
-    </nav>
-  </div>
-</footer>
+${siteFooter()}
 
-<script>
-document.getElementById('year').textContent=new Date().getFullYear();
-document.getElementById('burger').addEventListener('click',function(){document.getElementById('mnav').classList.add('open')});
-document.getElementById('mclose').addEventListener('click',function(){document.getElementById('mnav').classList.remove('open')});
-document.querySelectorAll('.mnav a').forEach(function(a){a.addEventListener('click',function(){document.getElementById('mnav').classList.remove('open')})});
-</script>
+<script src="/script.js"></script>
 </body>
 </html>`;
 
@@ -812,38 +770,7 @@ ${blogSchema(post)}
 </style>
 </head>
 <body>
-<a id="top"></a>
-
-<nav class="mnav" id="mnav" aria-label="Mobile">
-  <button class="mnav__close" id="mclose" aria-label="Close menu">&times;</button>
-  <a href="/">Home</a>
-  <a href="/#about">About</a>
-  <a href="/#listings">For Sale</a>
-  <a href="/sold/">Sold</a>
-  <a href="/blog/">Blog</a>
-  <a href="/#contact">Contact</a>
-  <a href="tel:+642102269245" class="mnav__phone">021 0226 9245</a>
-</nav>
-
-<header class="site-header scrolled" id="header">
-  <div class="wrap">
-    <a href="/" class="brand" aria-label="Sam Steel &amp; Brett Norris, Ray White Manurewa">
-      <img class="brand-logo" src="../../assets/raywhite-logo.png" alt="Ray White">
-      <span class="brand-txt">
-        <span class="name">Sam Steel &amp; Brett Norris</span>
-        <span class="sub">Ray White Manurewa</span>
-      </span>
-    </a>
-    <nav class="nav" aria-label="Primary">
-      <a href="/#about">About</a>
-      <a href="/#listings">For Sale</a>
-      <a href="/sold/">Sold</a>
-      <a href="/blog/" class="active">Blog</a>
-      <a href="/#contact" class="nav-cta">Get in Touch</a>
-    </nav>
-    <button class="burger" id="burger" aria-label="Open menu"><span></span><span></span><span></span></button>
-  </div>
-</header>
+${siteHeader({ active: "blog" })}
 
 <section class="page-hero post-hero">
   <div class="page-hero__media"><img src="${esc(assetUrl(post.heroSrc, '../../'))}" alt="${esc(post.imageAlt)}"></div>
@@ -870,7 +797,7 @@ ${blogSchema(post)}
     <p class="eyebrow" style="justify-content:center;color:rgba(255,255,255,.75)">Get in touch</p>
     <h2>Thinking about your <em>next move?</em></h2>
     <p>Sam and Brett offer honest, obligation-free appraisals across Wattle Downs, Manurewa, Hill Park, and South Auckland.</p>
-    <a href="/#contact" class="btn" style="background:var(--yellow);color:var(--near-black);border-color:var(--yellow)">Request an appraisal</a>
+    <a href="/appraisal" class="btn btn--yellow">Request an appraisal</a>
   </div>
 </section>
 
@@ -880,7 +807,7 @@ ${posts.filter(p => p.slug !== post.slug).length ? `<section class="related">
     <h2>Keep reading</h2>
     <div class="related__grid">
       ${posts.filter(p => p.slug !== post.slug).slice(0, 3).map(p =>
-        `<a class="rpost" href="/blog/${p.slug}/">
+        `<a class="rpost" href="/blog/${p.slug}">
           <span class="cat">${esc(p.suburb)}</span>
           <h3>${esc(p.title)}</h3>
           <p>${esc(p.excerpt)}</p>
@@ -891,24 +818,9 @@ ${posts.filter(p => p.slug !== post.slug).length ? `<section class="related">
   </div>
 </section>` : ''}
 
-<footer class="footer">
-  <div class="wrap">
-    <p>&copy; <span id="year">2026</span> Sam Steel &amp; Brett Norris, Ray White Manurewa. All rights reserved.</p>
-    <nav>
-      <a href="/">Home</a>
-      <a href="/sold/">Sold</a>
-      <a href="/blog/">Blog</a>
-      <a href="/#contact">Contact</a>
-    </nav>
-  </div>
-</footer>
+${siteFooter()}
 
-<script>
-document.getElementById('year').textContent=new Date().getFullYear();
-document.getElementById('burger').addEventListener('click',function(){document.getElementById('mnav').classList.add('open')});
-document.getElementById('mclose').addEventListener('click',function(){document.getElementById('mnav').classList.remove('open')});
-document.querySelectorAll('.mnav a').forEach(function(a){a.addEventListener('click',function(){document.getElementById('mnav').classList.remove('open')})});
-</script>
+<script src="/script.js"></script>
 </body>
 </html>`;
 
@@ -974,38 +886,7 @@ document.querySelectorAll('.mnav a').forEach(function(a){a.addEventListener('cli
 </style>
 </head>
 <body>
-<a id="top"></a>
-
-<nav class="mnav" id="mnav" aria-label="Mobile">
-  <button class="mnav__close" id="mclose" aria-label="Close menu">&times;</button>
-  <a href="/">Home</a>
-  <a href="/#about">About</a>
-  <a href="/#listings">For Sale</a>
-  <a href="/sold/">Sold</a>
-  <a href="/blog/">Blog</a>
-  <a href="/#contact">Contact</a>
-  <a href="tel:+642102269245" class="mnav__phone">021 0226 9245</a>
-</nav>
-
-<header class="site-header scrolled" id="header">
-  <div class="wrap">
-    <a href="/" class="brand" aria-label="Sam Steel &amp; Brett Norris, Ray White Manurewa">
-      <img class="brand-logo" src="../assets/raywhite-logo.png" alt="Ray White">
-      <span class="brand-txt">
-        <span class="name">Sam Steel &amp; Brett Norris</span>
-        <span class="sub">Ray White Manurewa</span>
-      </span>
-    </a>
-    <nav class="nav" aria-label="Primary">
-      <a href="/#about">About</a>
-      <a href="/#listings">For Sale</a>
-      <a href="/sold/">Sold</a>
-      <a href="/blog/" class="active">Blog</a>
-      <a href="/#contact" class="nav-cta">Get in Touch</a>
-    </nav>
-    <button class="burger" id="burger" aria-label="Open menu"><span></span><span></span><span></span></button>
-  </div>
-</header>
+${siteHeader({ active: "blog" })}
 
 <section class="page-hero index">
   <div class="page-hero__media"><img src="../assets/website-hero.jpg" alt="South Auckland property insights"></div>
@@ -1018,7 +899,7 @@ document.querySelectorAll('.mnav a').forEach(function(a){a.addEventListener('cli
 
 <section class="blog-list">
   <div class="wrap">
-    ${posts.length ? `<a class="featured" href="/blog/${posts[0].slug}/">
+    ${posts.length ? `<a class="featured" href="/blog/${posts[0].slug}">
       <div class="thumb"><img src="${esc(assetUrl(posts[0].heroSrc, '../'))}" alt="${esc(posts[0].imageAlt)}"></div>
       <div>
         <span class="cat">Featured &middot; ${esc(posts[0].suburb)}</span>
@@ -1029,7 +910,7 @@ document.querySelectorAll('.mnav a').forEach(function(a){a.addEventListener('cli
     </a>` : ''}
     ${posts.length > 1 ? `<div class="posts">
       ${posts.slice(1).map(p =>
-        `<a class="post" href="/blog/${p.slug}/">
+        `<a class="post" href="/blog/${p.slug}">
           <div class="c">
             <span class="cat">${esc(p.suburb)}</span>
             <h3>${esc(p.title)}</h3>
@@ -1047,28 +928,13 @@ document.querySelectorAll('.mnav a').forEach(function(a){a.addEventListener('cli
     <p class="eyebrow" style="justify-content:center;color:rgba(255,255,255,.75)">Get in touch</p>
     <h2>Thinking about your <em>next move?</em></h2>
     <p>Sam and Brett offer honest, obligation-free appraisals across Wattle Downs, Manurewa, Hill Park, and South Auckland.</p>
-    <a href="/#contact" class="btn" style="background:var(--yellow);color:var(--near-black);border-color:var(--yellow)">Request an appraisal</a>
+    <a href="/appraisal" class="btn btn--yellow">Request an appraisal</a>
   </div>
 </section>
 
-<footer class="footer">
-  <div class="wrap">
-    <p>&copy; <span id="year">2026</span> Sam Steel &amp; Brett Norris, Ray White Manurewa. All rights reserved.</p>
-    <nav>
-      <a href="/">Home</a>
-      <a href="/sold/">Sold</a>
-      <a href="/blog/">Blog</a>
-      <a href="/#contact">Contact</a>
-    </nav>
-  </div>
-</footer>
+${siteFooter()}
 
-<script>
-document.getElementById('year').textContent=new Date().getFullYear();
-document.getElementById('burger').addEventListener('click',function(){document.getElementById('mnav').classList.add('open')});
-document.getElementById('mclose').addEventListener('click',function(){document.getElementById('mnav').classList.remove('open')});
-document.querySelectorAll('.mnav a').forEach(function(a){a.addEventListener('click',function(){document.getElementById('mnav').classList.remove('open')})});
-</script>
+<script src="/script.js"></script>
 </body>
 </html>`;
 
@@ -1245,6 +1111,18 @@ function convertMarkdownToHtml(md) {
 // Build sold page and blog
 await buildSoldPage(data.sold);
 const blogPosts = await buildBlog();
+const contentPages = await buildContentPages({ OUT, SITE_ORIGIN, image, formSlot, formScript });
+
+// Add the content pages to the sitemap written above.
+if (!PREVIEW && contentPages?.length) {
+  const sitemapPath = path.join(OUT, "sitemap.xml");
+  const lastmod = new Date().toISOString().slice(0, 10);
+  const entries = contentPages
+    .map((p) => `  <url>\n    <loc>${SITE_ORIGIN}${p.route}</loc>\n    <lastmod>${lastmod}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>${p.priority}</priority>\n  </url>\n`)
+    .join("");
+  const sitemap = await fs.readFile(sitemapPath, "utf8");
+  await fs.writeFile(sitemapPath, sitemap.replace("</urlset>", `${entries}</urlset>`));
+}
 
 // Add the blog and every published post to the sitemap written above.
 if (!PREVIEW && blogPosts?.length) {

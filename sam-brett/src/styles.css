@@ -251,7 +251,7 @@ h1, h2, h3, h4 { font-family: var(--serif); color: var(--ink); font-weight: 500;
 .footer { background: var(--near-black); padding: 32px 0 }
 .footer .wrap { display: flex; justify-content: space-between; align-items: center }
 .footer p { font-size: 13px; color: #777; margin: 0 }
-.footer nav { display: flex; gap: 24px }
+.footer nav { display: flex; flex-wrap: wrap; gap: 8px 22px }
 .footer nav a { font-size: 13px; color: #777; transition: color .3s }
 .footer nav a:hover { color: #fff }
 
@@ -292,4 +292,170 @@ h1, h2, h3, h4 { font-family: var(--serif); color: var(--ink); font-weight: 500;
   html { scroll-behavior: auto }
   .reveal { opacity: 1; transform: none; transition: none }
   .hero__media img { animation: none }
+}
+
+/* =========================================================================
+   Nav: Locations dropdown + mobile group
+   ========================================================================= */
+.nav { gap: 22px }
+.nav a.active::after { width: 100% }
+.nav-dd { position: relative }
+.nav-dd__btn { display: inline-flex; align-items: center; gap: 6px; background: none; border: 0; padding: 6px 0; cursor: pointer; font-family: var(--sans); font-weight: 600; font-size: 13px; letter-spacing: .1em; text-transform: uppercase; color: rgba(255,255,255,.88); position: relative; transition: color .3s }
+.nav-dd__btn svg { width: 9px; height: 6px; transition: transform .3s var(--ease) }
+.nav-dd__btn::after { content: ""; position: absolute; left: 0; bottom: 0; width: 0; height: 1.5px; background: var(--yellow); transition: width .35s var(--ease) }
+.nav-dd:hover .nav-dd__btn::after, .nav-dd.active .nav-dd__btn::after { width: 100% }
+.site-header.scrolled .nav-dd__btn { color: var(--body) }
+.nav-dd__menu {
+  position: absolute; top: 100%; left: -18px; min-width: 210px; padding: 10px 0; margin-top: 12px;
+  background: var(--white); border: 1px solid var(--hairline); border-radius: 3px; box-shadow: 0 18px 44px rgba(0,0,0,.12);
+  opacity: 0; visibility: hidden; transform: translateY(6px); transition: opacity .25s var(--ease), transform .25s var(--ease), visibility .25s;
+}
+.nav-dd__menu::before { content: ""; position: absolute; left: 0; right: 0; top: -14px; height: 14px } /* hover bridge */
+.nav-dd:hover .nav-dd__menu, .nav-dd:focus-within .nav-dd__menu, .nav-dd.open .nav-dd__menu { opacity: 1; visibility: visible; transform: none }
+.nav-dd:hover .nav-dd__btn svg, .nav-dd.open .nav-dd__btn svg { transform: rotate(180deg) }
+.nav .nav-dd__menu a { display: block; padding: 10px 18px; color: var(--body) !important; text-transform: none; letter-spacing: .02em; font-size: 14.5px; font-weight: 400 }
+.nav .nav-dd__menu a::after { display: none }
+.nav .nav-dd__menu a:hover, .nav .nav-dd__menu a.active { background: var(--paper); color: var(--ink) !important; box-shadow: inset 2px 0 0 var(--yellow) }
+
+.mnav { overflow-y: auto; gap: 18px }
+.mnav a.active { color: var(--yellow) }
+.mnav__group { display: flex; flex-direction: column; align-items: center; gap: 10px }
+.mnav__label { font-family: var(--sans); font-weight: 700; font-size: 11px; letter-spacing: .24em; text-transform: uppercase; color: rgba(255,255,255,.5) }
+.mnav__group a { font-size: 14px; color: rgba(255,255,255,.85) }
+
+@media (max-width: 1100px) {
+  .burger { display: flex }
+  .nav { display: none }
+}
+
+/* =========================================================================
+   Stats ("Our real estate journey") — under About
+   ========================================================================= */
+.journey { border-top: 1px solid var(--hairline); padding-top: clamp(40px, 5vw, 64px); margin-top: clamp(48px, 6vw, 72px) }
+.journey h3 { font-size: clamp(26px, 3.2vw, 38px); margin-bottom: 16px }
+.journey__intro { max-width: 62ch; margin: 0 0 36px }
+.stats__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--hairline); border: 1px solid var(--hairline); border-radius: 3px; overflow: hidden }
+.stat { background: var(--white); padding: 30px 24px; transition: background .35s }
+.stat:hover { background: var(--paper) }
+.stat__value { display: block; font-family: var(--serif); font-size: clamp(26px, 2.6vw, 34px); color: var(--ink); font-weight: 500; line-height: 1.1 }
+.stat__label { display: block; font-family: var(--sans); font-weight: 700; font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); margin-top: 10px }
+.stat__value::after { content: ""; display: block; width: 22px; height: 2px; background: var(--yellow); margin-top: 14px }
+.stats__note { font-size: 13px; color: var(--muted); margin: 14px 0 0 }
+
+/* =========================================================================
+   Content pages (locations, testimonials, appraisal)
+   ========================================================================= */
+.chero { position: relative; color: #fff; overflow: hidden; background: var(--near-black); min-height: clamp(380px, 54vh, 580px); display: flex; align-items: flex-end; padding: 72px 0 clamp(48px, 6vw, 72px) }
+.chero__media { position: absolute; inset: 0; z-index: 0 }
+.chero__media img { width: 100%; height: 100%; object-fit: cover; opacity: .55 }
+.chero::after { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(180deg, rgba(14,14,16,.5) 0%, rgba(14,14,16,.35) 45%, rgba(14,14,16,.88) 100%) }
+.chero .wrap { position: relative; z-index: 2; width: 100% }
+.chero .kick { font-family: var(--sans); font-weight: 700; font-size: 12.5px; letter-spacing: .26em; text-transform: uppercase; color: rgba(255,255,255,.9); margin: 0 0 22px }
+.chero h1 { color: #fff; font-weight: 500; font-size: clamp(32px, 4.6vw, 58px); line-height: 1.08; max-width: 24ch }
+.chero .tag { max-width: 60ch; color: rgba(255,255,255,.86); font-size: clamp(16px, 1.7vw, 19px); margin: 22px 0 0; font-weight: 300; line-height: 1.6 }
+.chero .actions { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 32px }
+.btn--yellow { background: var(--yellow); color: var(--near-black); border-color: var(--yellow) }
+.btn--yellow:hover { background: #fff; border-color: #fff; color: var(--near-black) }
+
+.band { padding-block: clamp(56px, 8vw, 104px) }
+.band--paper { background: var(--paper) }
+.band h2 { font-size: clamp(28px, 3.6vw, 44px); margin-bottom: 18px }
+.band h2 em { font-style: italic }
+.lede { font-size: clamp(17px, 1.6vw, 19px); max-width: 62ch; margin: 0 0 20px; color: var(--body) }
+.prose p { max-width: 64ch; margin: 0 0 20px }
+
+.figures { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--hairline); border-block: 1px solid var(--hairline) }
+.figure { background: var(--white); padding: clamp(28px, 4vw, 44px) 20px; text-align: center }
+.figure strong { display: block; font-family: var(--serif); font-weight: 500; font-size: clamp(36px, 4.6vw, 56px); color: var(--ink); line-height: 1 }
+.figure span { display: block; font-family: var(--sans); font-weight: 700; font-size: 11.5px; letter-spacing: .18em; text-transform: uppercase; color: var(--muted); margin-top: 14px }
+
+.qualities { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin: 36px 0 28px }
+.quality { background: var(--white); border: 1px solid var(--hairline); border-top: 3px solid var(--yellow); border-radius: 3px; padding: 28px 26px }
+.quality h3 { font-size: 21px; margin-bottom: 12px }
+.quality p { margin: 0; font-size: 15.5px; line-height: 1.7 }
+
+.featured-reviews { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; margin-top: 32px }
+.freview { margin: 0; background: var(--white); border: 1px solid var(--hairline); border-radius: 6px; padding: 32px 32px 28px }
+.freview .stars, .tgrid .stars { color: #fbbc04; letter-spacing: 2px; font-size: 13px; margin-bottom: 14px }
+.freview blockquote { margin: 0; font-family: var(--serif); font-style: italic; font-size: 18.5px; line-height: 1.6; color: var(--ink) }
+.freview figcaption { margin-top: 18px; font-weight: 700; font-size: 13px; color: var(--ink) }
+.freview figcaption span, .tcard2 figcaption span { display: block; font-weight: 400; color: var(--muted) }
+.source { font-size: 13px; color: var(--muted); margin: 16px 0 0 }
+
+.reasons { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--hairline); border: 1px solid var(--hairline); border-radius: 3px; overflow: hidden; margin-top: 36px }
+.reason { background: var(--white); padding: 32px 28px 34px }
+.reason__num { display: block; font-family: var(--serif); font-size: 30px; color: var(--muted); line-height: 1; margin-bottom: 18px }
+.reason__num::after { content: ""; display: block; width: 22px; height: 2px; background: var(--yellow); margin-top: 12px }
+.reason h3 { font-size: 21px; margin-bottom: 12px }
+.reason p { margin: 0; font-size: 15.5px; line-height: 1.7 }
+
+.proof { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 5vw, 72px); align-items: start }
+.ticks { list-style: none; padding: 0; margin: 8px 0 0; display: grid; gap: 12px }
+.ticks li { position: relative; padding-left: 32px; color: var(--ink); font-weight: 400 }
+.ticks li::before { content: ""; position: absolute; left: 0; top: .5em; width: 16px; height: 9px; border-left: 2px solid var(--yellow); border-bottom: 2px solid var(--yellow); transform: rotate(-45deg) translateY(-4px) }
+.review-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px }
+.signoff { border-left: 2px solid var(--yellow); padding-left: clamp(20px, 3vw, 32px) }
+.signoff .big { font-family: var(--serif); font-size: clamp(22px, 2.6vw, 30px); color: var(--ink); line-height: 1.35; margin: 0 0 16px }
+.signoff .big em { font-style: italic }
+.signoff .who { font-family: var(--sans); font-weight: 700; font-size: 12px; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); margin: 22px 0 0 }
+
+.also { background: var(--near-black); color: rgba(255,255,255,.82); padding-block: clamp(40px, 5vw, 60px) }
+.also .wrap { display: flex; justify-content: space-between; align-items: center; gap: 28px; flex-wrap: wrap }
+.also h2 { color: #fff; font-size: clamp(22px, 2.6vw, 30px); margin-bottom: 8px }
+.also p { margin: 0; max-width: 62ch }
+.also .links { display: flex; gap: 12px; flex-wrap: wrap }
+
+.moments { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px; margin-top: 40px }
+.moment { background: var(--white); border: 1px solid var(--hairline); border-radius: 3px; overflow: hidden; display: flex; flex-direction: column }
+.moment__photos { display: grid; gap: 2px; aspect-ratio: 16/10; overflow: hidden; grid-template-rows: minmax(0, 1fr); background: var(--light-grey) }
+.moment__photos[data-n="2"] { grid-template-columns: 1fr 1fr }
+.moment__photos[data-n="3"] { grid-template-columns: 2fr 1fr; grid-template-rows: repeat(2, minmax(0, 1fr)) }
+.moment__photos[data-n="3"] img:first-child { grid-row: 1 / 3 }
+.moment__photos img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; min-height: 0 }
+.moment__body { padding: 26px 28px 30px }
+.moment time { font-family: var(--sans); font-weight: 700; font-size: 11.5px; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); display: flex; align-items: center; gap: 10px }
+.moment time::before { content: ""; width: 16px; height: 2px; background: var(--yellow) }
+.moment h3 { font-size: 22px; margin: 12px 0 12px }
+.moment p { margin: 0 0 10px; font-size: 15.5px; line-height: 1.7 }
+.moment p:last-child { margin-bottom: 0 }
+
+.tgrid { columns: 3 320px; column-gap: 24px; margin-top: 40px }
+.tcard2 { break-inside: avoid; margin: 0 0 24px; background: var(--white); border: 1px solid var(--hairline); border-radius: 6px; padding: 28px 28px 24px }
+.tcard2 h2 { font-size: 21px; margin-bottom: 12px; line-height: 1.25 }
+.tcard2 blockquote { margin: 0; font-size: 15.5px; line-height: 1.75; color: var(--body) }
+.tcard2 figcaption { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--hairline); font-weight: 700; font-size: 13px; color: var(--ink) }
+
+.appraise { display: grid; grid-template-columns: 1fr minmax(340px, 1fr); gap: clamp(36px, 5vw, 72px); align-items: start }
+.appraise .cta__form { position: sticky; top: 104px }
+.appraise .cta__form h2 { font-size: 26px; margin-bottom: 6px }
+.appraise .cta__form > p { font-size: 15px; margin: 0 0 18px }
+.qlist { list-style: none; padding: 0; margin: 24px 0 0; display: grid; gap: 18px }
+.qlist li { border-left: 2px solid var(--yellow); padding-left: 18px; font-size: 15.5px; line-height: 1.7 }
+.qlist strong { display: block; color: var(--ink); font-weight: 700 }
+
+.closing { background: var(--near-black); color: rgba(255,255,255,.82); text-align: center; padding-block: clamp(56px, 7vw, 96px) }
+.closing h2 { color: #fff; font-size: clamp(28px, 3.6vw, 44px); max-width: 22ch; margin: 0 auto 18px }
+.closing h2 em { font-style: italic }
+.closing p { max-width: 54ch; margin: 0 auto 30px }
+.closing .eyebrow { justify-content: center; color: rgba(255,255,255,.7) }
+.closing .actions { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap }
+.closing .btn--ghost { color: #fff }
+
+.more-link { margin-top: 28px }
+.more-link a { font-weight: 700; color: var(--ink); text-decoration: underline; text-decoration-color: var(--yellow); text-decoration-thickness: 2px; text-underline-offset: 5px }
+
+@media (max-width: 1024px) {
+  .reasons, .qualities { grid-template-columns: repeat(2, 1fr) }
+  .appraise { grid-template-columns: 1fr }
+  .appraise .cta__form { position: static }
+}
+@media (max-width: 768px) {
+  .stats__grid { grid-template-columns: repeat(2, 1fr) }
+  .stat { padding: 22px 16px }
+  .stat__value { font-size: 22px }
+  .reasons, .qualities, .featured-reviews, .moments, .proof { grid-template-columns: 1fr }
+  .figures { grid-template-columns: 1fr }
+  .figure { padding: 24px 16px }
+  .chero { min-height: 0; padding-top: 64px }
+  .chero h1 { font-size: 30px }
 }

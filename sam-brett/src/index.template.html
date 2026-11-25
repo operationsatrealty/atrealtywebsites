@@ -20,38 +20,7 @@
 </head>
 <body>
 
-<nav class="mnav" id="mnav" aria-label="Mobile">
-  <button class="mnav__close" id="mclose" aria-label="Close menu">&times;</button>
-  <a href="#top">Home</a>
-  <a href="#about">About</a>
-  <a href="#listings">For Sale</a>
-  <a href="/sold/">Sold</a>
-  <a href="/blog/">Blog</a>
-  <a href="#contact">Contact</a>
-  <a href="tel:+642102269245" class="mnav__phone">021 0226 9245</a>
-</nav>
-
-<a id="top"></a>
-
-<header class="site-header" id="header">
-  <div class="wrap">
-    <a href="/" class="brand" aria-label="Sam Steel & Brett Norris, Ray White Manurewa">
-      <img class="brand-logo" src="assets/raywhite-logo.png" alt="Ray White">
-      <span class="brand-txt">
-        <span class="name">Sam Steel &amp; Brett Norris</span>
-        <span class="sub">Ray White Manurewa</span>
-      </span>
-    </a>
-    <nav class="nav" aria-label="Primary">
-      <a href="#about">About</a>
-      <a href="#listings">For Sale</a>
-      <a href="/sold/">Sold</a>
-      <a href="/blog/">Blog</a>
-      <a href="#contact" class="nav-cta">Get in Touch</a>
-    </nav>
-    <button class="burger" id="burger" aria-label="Open menu"><span></span><span></span><span></span></button>
-  </div>
-</header>
+{{SITE_HEADER}}
 
 <section class="hero" id="hero">
   <div class="hero__media"><img src="assets/website-hero.jpg" alt="Ray White Manurewa" fetchpriority="high"></div>
@@ -60,7 +29,7 @@
     <h1>Trusted expertise, <em>proven</em> results.</h1>
     <p class="sub">Decades of combined experience helping families and investors across Wattle Downs, Manurewa, Hill Park and the wider South Auckland community.</p>
     <div class="actions">
-      <a href="#contact" class="btn">Request an appraisal</a>
+      <a href="/appraisal" class="btn">Request an appraisal</a>
       <a href="#listings" class="btn btn--ghost">View properties</a>
     </div>
   </div>
@@ -113,6 +82,26 @@
         <div class="award-item"><span class="award-item__label">2021</span><span class="award-item__title">21 Club</span></div>
       </div>
     </div>
+
+    <div class="journey reveal">
+      <p class="eyebrow">Our real estate journey</p>
+      <h3>Our combined report card.</h3>
+      <p class="journey__intro">It&rsquo;s important to understand the credentials of the agents you&rsquo;re looking to employ. Here is our combined report card of what we&rsquo;ve had the opportunity to achieve in our careers &mdash; an insight into the type of agents we are.</p>
+      <div class="stats__grid">
+        <div class="stat"><span class="stat__value">1,858</span><span class="stat__label">Number of sales</span></div>
+        <div class="stat"><span class="stat__value">31</span><span class="stat__label">Average days on market</span></div>
+        <div class="stat"><span class="stat__value">$2,610,000</span><span class="stat__label">Highest sale price</span></div>
+        <div class="stat"><span class="stat__value">$1,040,000</span><span class="stat__label">Average sale price</span></div>
+        <div class="stat"><span class="stat__value">767</span><span class="stat__label">Auctions</span></div>
+        <div class="stat"><span class="stat__value">$410,000</span><span class="stat__label">Highest above reserve</span></div>
+        <div class="stat"><span class="stat__value">67</span><span class="stat__label">Awards won</span></div>
+        <div class="stat"><span class="stat__value">$728,843,250</span><span class="stat__label">In sales</span></div>
+        <div class="stat"><span class="stat__value">91%</span><span class="stat__label">Clearance rate</span></div>
+        <div class="stat"><span class="stat__value">45 years</span><span class="stat__label">Experience in sales</span></div>
+        <div class="stat"><span class="stat__value">27</span><span class="stat__label">Postcodes sold in</span></div>
+        <div class="stat"><span class="stat__value">37</span><span class="stat__label">Sold last year</span></div>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -146,6 +135,7 @@
       </div>
       <button class="tscroll-btn tscroll-btn--next" aria-label="Next reviews">&rsaquo;</button>
     </div>
+    <p class="more-link"><a href="/testimonials">Read all testimonials &rarr;</a></p>
   </div>
 </section>
 
@@ -208,17 +198,7 @@
   </div>
 </section>
 
-<footer class="footer">
-  <div class="wrap">
-    <p>&copy; <span id="year">2026</span> Sam Steel &amp; Brett Norris, Ray White Manurewa. All rights reserved.</p>
-    <nav>
-      <a href="/">Home</a>
-      <a href="/sold/">Sold</a>
-      <a href="/blog/">Blog</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </div>
-</footer>
+{{SITE_FOOTER}}
 
 <script src="script.js"></script>
 <script async src="https://atrealtygroup.co.nz/mkt-forms-embed.js"></script>

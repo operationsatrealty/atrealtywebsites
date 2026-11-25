@@ -22,6 +22,16 @@
     a.addEventListener('click', function () { mnav.classList.remove('open') });
   });
 
+  /* Locations dropdown: hover/focus opens it via CSS; click and Escape for touch and keyboard */
+  document.querySelectorAll('.nav-dd').forEach(function (dd) {
+    var btn = dd.querySelector('.nav-dd__btn');
+    function set(open) { dd.classList.toggle('open', open); btn.setAttribute('aria-expanded', open ? 'true' : 'false') }
+    btn.addEventListener('click', function (e) { e.stopPropagation(); set(!dd.classList.contains('open')) });
+    dd.addEventListener('keydown', function (e) { if (e.key === 'Escape') { set(false); btn.focus() } });
+    dd.addEventListener('focusout', function (e) { if (!dd.contains(e.relatedTarget)) set(false) });
+    document.addEventListener('click', function () { set(false) });
+  });
+
   /* Review carousel scroll */
   var tscroll = document.getElementById('tscroll');
   if (tscroll) {

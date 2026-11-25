@@ -17,11 +17,6 @@
   ],
   "redirects": [
     {
-      "source": "/testimonials",
-      "destination": "/#reviews",
-      "permanent": true
-    },
-    {
       "source": "/my-properties",
       "destination": "/#listings",
       "permanent": true
