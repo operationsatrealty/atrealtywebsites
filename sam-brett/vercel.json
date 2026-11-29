@@ -17,23 +17,68 @@
   ],
   "redirects": [
     {
-      "source": "/my-properties",
+      "source": "/my-properties/:path*",
       "destination": "/#listings",
       "permanent": true
     },
     {
-      "source": "/recent-sales",
-      "destination": "/#sales",
+      "source": "/current-listings/:path*",
+      "destination": "/#listings",
       "permanent": true
     },
     {
-      "source": "/contact",
+      "source": "/our-properties/:path*",
+      "destination": "/#listings",
+      "permanent": true
+    },
+    {
+      "source": "/properties/:path*",
+      "destination": "/sold",
+      "permanent": true
+    },
+    {
+      "source": "/recent-sales/:path*",
+      "destination": "/sold",
+      "permanent": true
+    },
+    {
+      "source": "/contact/:path*",
       "destination": "/#contact",
       "permanent": true
     },
     {
-      "source": "/privacy-policy",
+      "source": "/about/:path*",
       "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/privacy-policy/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/author/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/feed/:path*",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/comments/:path*",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/embed/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/(page-sitemap|bricks_template-sitemap|sitemap_index)\\.xml",
+      "destination": "/sitemap.xml",
       "permanent": true
     }
   ]
