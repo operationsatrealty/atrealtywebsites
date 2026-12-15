@@ -1,6 +1,7 @@
 # Kartik Ohari — Ray White Manukau
 
-Marketing site, live at kartik-ohari.vercel.app (deployed with the Vercel CLI). A per-agent
+Marketing site, live at kartik-ohari.vercel.app. Vercel deploys it whenever `main`
+changes, and it rebuilds daily (see "Keeping it fresh"). A per-agent
 copy of the `aryaan-batra` redesign (branch `aryaan-redesign`, 30b0f29) — kept separate on purpose so a change for
 one agent can never affect another's site.
 
@@ -23,8 +24,8 @@ drops sales with a future settlement date and the second copy of a sale recorded
 two offices, so the total is lower than the "Sold" count on the group site.
 
 The first snapshot (15 Dec 2026) came from Kartik's public page on
-raywhiteatrealty.co.nz, which reads the same VaultRE records. Run a live build once
-the credentials are set.
+raywhiteatrealty.co.nz, which reads the same VaultRE records. Live builds now fetch
+from VaultRE directly.
 
 Testimonials and awards are from his Ray White profile, quoted word for word.
 
@@ -62,10 +63,15 @@ in `summary`. `levani-lumon` and `tom-mccartney` do show them.
 
 ## Keeping it fresh
 
-`.github/workflows/daily-rebuild.yml` has a step for this site, which skips until the
-secret `VERCEL_DEPLOY_HOOK_KARTIK_OHARI` exists. The hook needs a Vercel project
-connected to this repo (root directory `kartik-ohari`, production branch `main`). The
-first deploy was from the CLI to a personal Vercel account, which isn't connected.
+`.github/workflows/daily-rebuild.yml` rebuilds this site every day at about 6pm (5pm
+in winter), using the deploy hook in the GitHub secret
+`VERCEL_DEPLOY_HOOK_KARTIK_OHARI`. To refresh it sooner, run **Daily rebuild** from
+the repo's Actions tab; that rebuilds the other agents' sites too.
+
+The site runs from the `atrealtywebsites-kartik-ohari` project in the group's Vercel
+account, connected to this repo (root directory `kartik-ohari`, production branch
+`main`). Don't deploy with the Vercel CLI from a folder linked before 16 Dec 2026: it
+may still point at the retired first copy, which no longer has the public address.
 
 `VAULTRE_BEARER_TOKEN_MANGERE_BRIDGE` is required for Kartik, not optional: some of
 his listings are held by the Māngere Bridge office.
