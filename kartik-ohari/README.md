@@ -1,6 +1,7 @@
 # Kartik Ohari — Ray White Manukau
 
-Marketing site, live at kartik-ohari.vercel.app. Vercel deploys it whenever `main`
+Marketing site, live at www.kartikohari.co.nz (DNS at Crazy Domains; kartikohari.co.nz
+redirects there, and kartik-ohari.vercel.app still works). Vercel deploys it whenever `main`
 changes, and it rebuilds daily (see "Keeping it fresh"). A per-agent
 copy of the `aryaan-batra` redesign (branch `aryaan-redesign`, 30b0f29) — kept separate on purpose so a change for
 one agent can never affect another's site.
@@ -83,8 +84,10 @@ Realty app.
 
 ## Market news
 
-`blog.html` is a static page at the folder root, copied from Aryaan's site. Check
-that the `market-news-refresh` scheduled task covers this folder, or it will go stale.
+`blog.html` is a static page at the folder root, written for Kartik (last updated 16 Dec
+2026). Nothing refreshes it automatically, so update it by hand. Suburb medians come
+from the REINZ Market Insights 12-month export that raywhiteatrealty.co.nz uses; quote
+those, not single months, which have too few sales.
 
 ## Files
 
