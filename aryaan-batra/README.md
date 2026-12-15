@@ -1,6 +1,6 @@
 # Aryaan Batra — Ray White Manukau
 
-Marketing site, live at aryaan-batra.vercel.app. A per-agent copy of the
+Marketing site, live at www.aryaanbatra.co.nz. A per-agent copy of the
 `levani-lumon` / `tom-mccartney` build — kept separate on purpose so a change for
 one agent can never affect another's site.
 
@@ -46,6 +46,9 @@ the snapshot and says so in the log. Odd values (a price with no $ sign, 21 car
 spaces) are logged as `Check in VaultRE`, and left as they are for someone to fix
 at the source.
 
+To take a listing off the site while VaultRE still shows it for sale, add its web
+ID to `HIDDEN_LISTINGS` in `build.mjs`.
+
 ## Sale prices
 
 Per-address sale prices aren't shown, as on Ray White's own pages and on
@@ -72,7 +75,7 @@ deploys this folder.
 ```
 src/index.template.html   markup, with {{PLACEHOLDER}} slots
 src/styles.css            the styles
-src/script.js             nav, reveals, video, FAQ, contact form
+src/script.js             nav, reveals, reviews, FAQ
 build.mjs                 fetch → optimise images → render → dist/
 vaultre.mjs               VaultRE client (build-time only)
 data/listings.json        last good snapshot; the offline fallback

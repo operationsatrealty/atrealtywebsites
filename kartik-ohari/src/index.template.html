@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kartik Ohari | Real Estate Agent South Auckland — Ray White Manukau</title>
+  <meta name="description" content="Kartik Ohari — Licensee Salesperson at Ray White Manukau. {{SOLD_COUNT}} settled sales worth {{TOTAL_SETTLED}}, {{RECENT24_COUNT}} in the last 24 months. Auction specialist across Papatoetoe, Papakura, Weymouth, Manurewa and greater South Auckland. Call 021 100 0008." />
+  <meta name="theme-color" content="#353537" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.kartikohari.co.nz/" />
+  <meta property="og:title" content="Kartik Ohari | South Auckland Real Estate — Ray White Manukau" />
+  <meta property="og:description" content="{{SOLD_COUNT}} settled sales worth {{TOTAL_SETTLED}}. A family pedigree in real estate, backed by the full power of Ray White." />
+  <meta property="og:image" content="https://www.kartikohari.co.nz/assets/kartik-ohari.jpg" />
+  <link rel="canonical" href="https://www.kartikohari.co.nz/" />
+
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+
+  <!-- Brand fonts: Lato (primary) + Playfair Display (headings) per Ray White brand guidelines -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+
+  <link rel="preload" as="image" href="assets/kartik-hero.webp" type="image/webp" />
+  <link rel="stylesheet" href="styles.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "RealEstateAgent",
+    "name": "Kartik Ohari",
+    "jobTitle": "Licensee Salesperson",
+    "url": "https://www.kartikohari.co.nz/",
+    "image": "https://www.kartikohari.co.nz/assets/kartik-ohari.jpg",
+    "telephone": "+64211000008",
+    "email": "kartik.ohari@raywhite.com",
+    "worksFor": { "@type": "Organization", "name": "Ray White Manukau (A T Realty Limited)" },
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "603 Great South Road",
+      "addressLocality": "Manukau City",
+      "addressRegion": "Auckland",
+      "postalCode": "2104",
+      "addressCountry": "NZ"
+    },
+    "award": ["Elite Performer 2025/2026", "Premier Performer 2025/2026", "Elite Performer 2024/2025", "Premier Performer 2024/2025"],
+    "areaServed": ["Papatoetoe", "Papakura", "Weymouth", "Takanini", "Wattle Downs", "Manurewa", "Clendon Park", "Pokeno", "Flat Bush", "Otara", "Rosehill"]
+  }
+  </script>
+</head>
+<body id="home">
+  <!-- ================= HEADER / NAV ================= -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#home" class="brand" aria-label="Kartik Ohari, Ray White Manukau: home">
+        <img src="assets/raywhite-mark.png" alt="Ray White" />
+        <span class="label">Ray White Manukau</span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#about" class="label">About</a>
+        <a href="#listings" class="label">For sale</a>
+        <a href="#sold" class="label">Sold</a>
+        <a href="#reviews" class="label">Reviews</a>
+        <a href="blog" class="label">Market news</a>
+        <a href="#contact" class="btn btn--solid">Book an appraisal</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+      <div class="hero__text">
+        <span class="label role reveal"><span>Licensee Salesperson</span><span class="sep"> · </span><span>South Auckland</span></span>
+        <h1 class="serif reveal d1">Kartik<br /><em>Ohari</em></h1>
+        <p class="reveal d2">A family pedigree in real estate, back-to-back Elite Performer years, and the full power of Ray White behind your home.</p>
+        <div class="hero__actions reveal d3">
+          <a class="btn btn--solid" href="#contact">Book an appraisal
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M1 8h13M9 3l5 5-5 5"/></svg></a>
+          <a class="btn btn--light" href="tel:+64211000008">021 100 0008</a>
+        </div>
+        <div class="hero__facts reveal d3">
+          <div><strong>{{SOLD_COUNT}}</strong><span>Settled sales</span></div>
+          <div><strong>{{RECENT24_COUNT}}</strong><span>Sales in the last 24 months</span></div>
+          <div><strong>{{TOTAL_SETTLED}}</strong><span>Settled in property sales</span></div>
+        </div>
+      </div>
+      <div class="hero__media">
+        <img src="assets/kartik-hero.webp" width="2000" height="1125" alt="Kartik Ohari, Ray White Manukau" fetchpriority="high" />
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="block intro" id="about">
+      <div class="container">
+        <span class="label label--rule reveal">About Kartik</span>
+        <div>
+          <p class="statement serif reveal d1">Real estate in the family, <em>and the results to match</em>. Since {{FIRST_YEAR}} Kartik has put together <mark>{{SOLD_COUNT}} settled sales</mark> worth {{TOTAL_SETTLED}}.</p>
+          <div class="cols reveal d2">
+            <p>Kartik was picked early as a young agent with real potential. He is now a leading listing agent at Ray White Manukau across every method of sale, auctions above all, and homeowners and investors come to him for his read of the market.</p>
+            <p>“His professionalism, dedication and maturity make him one of the rising stars in South Auckland real estate. All I can say is, watch this space!” Richie Lewis, sales manager.</p>
+          </div>
+          <div class="areas reveal">
+            <span class="label">Where he works</span>
+            <p>Papatoetoe, Papakura, Weymouth, Takanini, Wattle Downs, Manurewa, Clendon Park, Pōkeno, Flat Bush, Ōtara, Rosehill and beyond.</p>
+          </div>
+          <div class="areas reveal">
+            <span class="label">Recognition</span>
+            <p>Ray White Elite Performer and Premier Performer, 2024/2025 and 2025/2026.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= HOW KARTIK SELLS ================= -->
+    <section class="block block--paper" id="services">
+      <div class="container">
+        <div class="head">
+          <h2 class="serif reveal">How Kartik <em>sells</em></h2>
+          <p class="reveal d1">Whatever your property goal, there's a clear path forward.</p>
+        </div>
+        <div class="steps">
+          <div class="step reveal"><span class="num">01</span><h3>Auction campaigns</h3><p>Competitive tension, a firm date and an unconditional result. Auctions are where Kartik is strongest.</p></div>
+          <div class="step reveal d1"><span class="num">02</span><h3>Selling your home</h3><p>Tailored marketing, sharp negotiation and honest advice, with communication at every step.</p></div>
+          <div class="step reveal d2"><span class="num">03</span><h3>Units and investments</h3><p>Real campaigns at every price point, from two-bedroom units to sites for investors.</p></div>
+          <div class="step reveal d3"><span class="num">04</span><h3>Buying with confidence</h3><p>Local insight on streets, schools and value, plus early access to listings across the Ray White network.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TRACK RECORD ================= -->
+    <section class="block record" id="record">
+      <div class="container">
+        <div>
+          <span class="label label--rule reveal">Track record</span>
+          <h2 class="serif reveal d1">Momentum you can <em>measure</em></h2>
+          <p class="lead reveal d2">{{AUCTION_POINT}}.</p>
+        </div>
+        <ul class="ledger reveal d1">
+          <li><span class="y">{{TOTAL_SETTLED}}</span><span class="t">Settled in total</span></li>
+          <li><span class="y">{{SOLD_COUNT}}</span><span class="t">Settled sales</span></li>
+          <li><span class="y">{{RECENT24_VALUE}}</span><span class="t">Settled, last 24 months</span></li>
+          <li><span class="y">{{RECENT24_COUNT}}</span><span class="t">Sales, last 24 months</span></li>
+          <li><span class="y">{{AVG_12M}}</span><span class="t">Average price, last year</span></li>
+          <li><span class="y">{{CURRENT_COUNT}}</span><span class="t">On the market now</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= FOR SALE ================= -->
+    <section class="block forsale" id="listings">
+      <div class="container">
+        <div class="head">
+          <h2 class="serif reveal">For <em>sale</em></h2>
+          <p class="reveal d1">Homes Kartik is selling right now. Tap a home for photos, open homes and full details.</p>
+        </div>
+        {{CURRENT_LISTINGS}}
+      </div>
+    </section>
+
+    <!-- ================= SOLD ================= -->
+    <section class="block soldblock" id="sold">
+      <div class="container">
+        <div class="head">
+          <h2 class="serif reveal">Recently <em>sold</em></h2>
+          <p class="reveal d1">The latest of {{SOLD_COUNT}} settled sales, from Ray White's own records.</p>
+        </div>
+        {{RECENT_SOLD}}
+        <div class="block__foot reveal">
+          <a class="btn btn--dark" href="https://rwmanukau.co.nz/agents/kartik-ohari/144966" target="_blank" rel="noopener">See Kartik on Ray White
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M1 8h13M9 3l5 5-5 5"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= REVIEWS ================= -->
+    <section class="block voices" id="reviews">
+      <div class="container">
+        <span class="label label--rule">In their words</span>
+        <div class="voice-stage">
+          <div class="voice active">
+            <blockquote>“He has guided me through buying and selling houses with ease and professionalism.”</blockquote>
+            <cite><b>Ricky Grover</b><span>Ray White testimonial</span></cite>
+          </div>
+          <div class="voice">
+            <blockquote>“Kartik secured a premium price for our property and went above and beyond to ensure a successful sale.”</blockquote>
+            <cite><b>JSB Nominees Limited</b><span>Ray White testimonial</span></cite>
+          </div>
+          <div class="voice">
+            <blockquote>“Very much a people person I felt kept in the loop almost daily made our life so much easier”</blockquote>
+            <cite><b>Moses Murray</b><span>Ray White testimonial</span></cite>
+          </div>
+          <div class="voice">
+            <blockquote>“Kartik came in and showed us houses that matched our criteria and we bought within a week of working with him.”</blockquote>
+            <cite><b>Shane Ausagetaliitama Ah-You</b><span>Ray White testimonial</span></cite>
+          </div>
+          <div class="voice">
+            <blockquote>“I would highly recommend this young man as he is very knowledgeable and has a great work ethic.”</blockquote>
+            <cite><b>Mike Richardson</b><span>Ray White testimonial</span></cite>
+          </div>
+          <div class="voice">
+            <blockquote>“Kartik was easy to deal with, he was professional and had good knowledge of the market”</blockquote>
+            <cite><b>Wendy Ann Quist</b><span>Ray White testimonial</span></cite>
+          </div>
+        </div>
+        <div class="voice-nav">
+          <button type="button" class="active" data-i="0" aria-label="Review 1">01</button>
+          <button type="button" data-i="1" aria-label="Review 2">02</button>
+          <button type="button" data-i="2" aria-label="Review 3">03</button>
+          <button type="button" data-i="3" aria-label="Review 4">04</button>
+          <button type="button" data-i="4" aria-label="Review 5">05</button>
+          <button type="button" data-i="5" aria-label="Review 6">06</button>
+          <a class="more" href="https://rwmanukau.co.nz/agents/kartik-ohari/144966" target="_blank" rel="noopener">More reviews on Ray White</a>
+        </div>
+        <div class="notes" id="why">
+          <div class="note reveal"><h3>In the loop</h3><p>One client felt kept up to date almost daily.</p></div>
+          <div class="note reveal d1"><h3>Does the homework</h3><p>A vendor praised the due diligence he did with local agents before setting the marketing plan.</p></div>
+          <div class="note reveal d2"><h3>Professional and straightforward</h3><p>Those are his buyers' words. They had missed out on a few houses before he found them one.</p></div>
+          <div class="note reveal"><h3>Energy that sells</h3><p>{{RECENT24_COUNT}} sales in 24 months doesn't happen by waiting.</p></div>
+          <div class="note reveal d1"><h3>Recognised by Ray White</h3><p>Elite Performer and Premier Performer two years running.</p></div>
+          <div class="note reveal d2"><h3>Local knowledge</h3><p>Papatoetoe, Papakura, Weymouth and Takanini: the suburbs where he has sold the most.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= A T REALTY NETWORK ================= -->
+    <section class="block block--paper" id="network">
+      <div class="container">
+        <div class="head">
+          <h2 class="serif reveal">The power behind <em>your sale</em></h2>
+          <p class="reveal d1">List with Kartik and you tap into A T Realty, one of New Zealand's most active Ray White groups.</p>
+        </div>
+        <div class="netgrid">
+          <div class="netstat reveal"><strong>$19.8m</strong><span>Highest sale price achieved</span></div>
+          <div class="netstat reveal d1"><strong>15,549</strong><span>Customers served annually</span></div>
+          <div class="netstat reveal d2"><strong>2,248</strong><span>Sales transactions a year</span></div>
+          <div class="netstat reveal"><strong>1,793</strong><span>Properties under management</span></div>
+          <div class="netstat reveal d1"><strong>1,824</strong><span>Open-home attendees met monthly</span></div>
+          <div class="netstat reveal d2"><strong>4</strong><span>Offices across South &amp; Central Auckland</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FAQ ================= -->
+    <section class="block faq" id="faq">
+      <div class="container">
+        <div>
+          <span class="label label--rule reveal">Good questions</span>
+          <h2 class="serif reveal d1">What sellers ask <em>every week</em></h2>
+        </div>
+        <div class="faq__list reveal">
+        <details class="faq__item">
+          <summary>Why do you push auctions so hard?</summary>
+          <p>Because a firm date changes buyer behaviour. An auction campaign compresses interest into three weeks, puts qualified buyers in one room, and when the hammer falls the sale is unconditional — no finance clauses, no cold feet. When an auction isn't the right fit for your property or your timeline, I'll tell you that too.</p>
+        </details>
+        <details class="faq__item">
+          <summary>What does an appraisal involve, and what does it cost?</summary>
+          <p>Nothing — it's free and there's no obligation. I walk the property, pull the recent comparable sales around you, and give you an honest range plus a recommended campaign. You'll leave the conversation knowing what your home is worth and what I'd do to sell it, whether or not you list with me.</p>
+        </details>
+        <details class="faq__item">
+          <summary>My property is a small unit, not a showpiece home. Will it get real attention?</summary>
+          <p>Yes. I run campaigns for first-rung units as well as family homes, and every campaign gets professional marketing and a proper strategy. My sales in the last 24 months run from two-bedroom units in Weymouth and Wiri to a six-bedroom home in Flat Bush.</p>
+        </details>
+        <details class="faq__item">
+          <summary>How will I know what's happening during my campaign?</summary>
+          <p>You'll hear from me after every open home and every significant buyer conversation. One client said they felt "kept in the loop almost daily", and that's the standard I work to. You will never be the last to know anything about your own sale.</p>
+        </details>
+      </div>
+      </div>
+    </section>
+
+    <!-- ================= APPRAISAL ================= -->
+    <section class="block apprais" id="contact">
+      <div class="container">
+        <div>
+          <span class="label label--rule reveal">Private appraisal</span>
+          <h2 class="serif reveal d1">What is your home <em>worth</em> today?</h2>
+          <p class="lead reveal d2">Book a free, no-obligation appraisal. Kartik will give you an honest range and a clear plan, whether or not you list with him.</p>
+          <ul class="apprais__contact reveal d2">
+            <li><span class="label">Call or text</span><a href="tel:+64211000008">021 100 0008</a></li>
+            <li><span class="label">Email</span><a href="mailto:kartik.ohari@raywhite.com">kartik.ohari@raywhite.com</a></li>
+            <li><span class="label">Office</span>603 Great South Road, Manukau City 2104</li>
+          </ul>
+        </div>
+        <div class="form-embed reveal d1">
+          <div data-atr-form="sales-appraisal-kartik-ohari"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div>
+          <img src="assets/raywhite-mark.png" alt="Ray White" class="footer__mark" />
+          <p class="footer__name">Kartik Ohari</p>
+          <p>Licensee Salesperson, Ray White Manukau</p>
+        </div>
+        <div>
+          <h4 class="label">Contact</h4>
+          <ul>
+            <li><a href="tel:+64211000008">021 100 0008</a></li>
+            <li><a href="mailto:kartik.ohari@raywhite.com">kartik.ohari@raywhite.com</a></li>
+            <li><a href="https://rwmanukau.co.nz/agents/kartik-ohari/144966" target="_blank" rel="noopener">Ray White profile</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="label">Explore</h4>
+          <ul>
+            <li><a href="#about">About Kartik</a></li>
+            <li><a href="#services">How Kartik sells</a></li>
+            <li><a href="#listings">For sale</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="blog">Market news</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="label">Our offices</h4>
+          <ul>
+            <li>Manukau<br />603 Great South Road</li>
+            <li>Manurewa<br />182 Great South Road</li>
+            <li>Māngere Bridge<br />20 Coronation Road</li>
+            <li>Auckland Central<br />200 Victoria Street West</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__legal">
+        <span>© <span id="year"></span> A T Realty Limited, Licensed (REAA 2008). Ray White Manukau.</span>
+        <a href="#home">Back to top</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="callbar">
+    <a href="tel:+64211000008">Call Kartik</a>
+    <a href="#contact">Appraisal</a>
+  </div>
+
+  <script src="script.js"></script>
+  <script src="https://atrealtygroup.co.nz/mkt-forms-embed.js" async></script>
+</body>
+</html>
