@@ -83,8 +83,10 @@ Realty app.
 
 ## Market news
 
-`blog.html` is a static page at the folder root, copied from Aryaan's site. Check
-that the `market-news-refresh` scheduled task covers this folder, or it will go stale.
+`blog.html` is a static page at the folder root, written for Kartik (last updated 16 Dec
+2026). Nothing refreshes it automatically, so update it by hand. Suburb medians come
+from the REINZ Market Insights 12-month export that raywhiteatrealty.co.nz uses; quote
+those, not single months, which have too few sales.
 
 ## Files
 
