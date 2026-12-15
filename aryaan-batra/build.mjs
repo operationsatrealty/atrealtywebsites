@@ -1,5 +1,5 @@
 /**
- * Build the Aryaan Batra site (aryaan-batra.vercel.app).
+ * Build the Aryaan Batra site (www.aryaanbatra.co.nz).
  *
  *   node build.mjs             → dist/  (fetches VaultRE when credentials are set)
  *   node build.mjs --offline   → skip VaultRE, use the committed snapshot
@@ -28,7 +28,7 @@ import { agentListings, vaultreConfigured } from "./vaultre.mjs";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const AGENT_EMAIL = "aryaan.batra@raywhite.com";
-const SITE_ORIGIN = "https://aryaan-batra.vercel.app";
+const SITE_ORIGIN = "https://www.aryaanbatra.co.nz";
 
 /** How many recently settled sales the listings section shows. */
 const SOLD_CARDS = 6;

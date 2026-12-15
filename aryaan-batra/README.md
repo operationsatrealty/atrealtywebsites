@@ -1,6 +1,6 @@
 # Aryaan Batra — Ray White Manukau
 
-Marketing site, live at aryaan-batra.vercel.app. A per-agent copy of the
+Marketing site, live at www.aryaanbatra.co.nz. A per-agent copy of the
 `levani-lumon` / `tom-mccartney` build — kept separate on purpose so a change for
 one agent can never affect another's site.
 
