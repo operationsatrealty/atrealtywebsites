@@ -801,7 +801,7 @@ ${appraisalBlock({
           <figure class="split__photo">${img(images.contact, images.contact.alt, { sizes: "(max-width: 900px) 460px, 380px" })}</figure>
         </div>
         <div class="prose">
-          <p>${esc(office.brand)} is on ${esc(office.address)}. ${esc(agent.firstName)} spends most of her time out in Herne Bay, Ponsonby, Grey Lynn and the neighbouring suburbs, so call ahead and she’ll meet you wherever suits.</p>
+          <p>${esc(office.brand)} is at ${esc(office.address)}. ${esc(agent.firstName)} spends most of her time out in Herne Bay, Ponsonby, Grey Lynn and the neighbouring suburbs, so call ahead and she’ll meet you wherever suits.</p>
           <p><a class="link" href="${esc(office.mapsUrl)}" target="_blank" rel="noopener">Open in Google Maps</a></p>
         </div>
       </div>

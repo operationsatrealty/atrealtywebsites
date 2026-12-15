@@ -53,13 +53,13 @@ const FORM = { slug: "casey-green-sales-appraisal", origin: "https://atrealtygro
 const OFFICE = {
   brand: "Ray White Auckland Central",
   legalName: "A T Realty Limited",
-  street: "Level 3, 246 Queen Street",
+  street: "200 Victoria Street West",
   locality: "Auckland Central",
   postalCode: "1010",
-  address: "Level 3, 246 Queen Street, Auckland City",
+  address: "200 Victoria Street West, Auckland Central",
   phone: "0800 002 420",
   phoneHref: "+64800002420",
-  mapsUrl: "https://maps.google.com/?q=246+Queen+Street,+Auckland+Central,+1010",
+  mapsUrl: "https://maps.google.com/?q=200+Victoria+Street+West,+Auckland+Central,+1010",
 };
 
 /**
