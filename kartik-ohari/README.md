@@ -1,6 +1,7 @@
 # Kartik Ohari — Ray White Manukau
 
-Marketing site, live at kartik-ohari.vercel.app. Vercel deploys it whenever `main`
+Marketing site, live at www.kartikohari.co.nz (DNS at Crazy Domains; kartikohari.co.nz
+redirects there, and kartik-ohari.vercel.app still works). Vercel deploys it whenever `main`
 changes, and it rebuilds daily (see "Keeping it fresh"). A per-agent
 copy of the `aryaan-batra` redesign (branch `aryaan-redesign`, 30b0f29) — kept separate on purpose so a change for
 one agent can never affect another's site.

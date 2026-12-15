@@ -1,5 +1,5 @@
 /**
- * Build the Kartik Ohari site (kartik-ohari.vercel.app).
+ * Build the Kartik Ohari site (www.kartikohari.co.nz).
  *
  *   node build.mjs             → dist/  (fetches VaultRE when credentials are set)
  *   node build.mjs --offline   → skip VaultRE, use the committed snapshot
@@ -28,7 +28,7 @@ import { agentListings, vaultreConfigured } from "./vaultre.mjs";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const AGENT_EMAIL = "kartik.ohari@raywhite.com";
-const SITE_ORIGIN = "https://kartik-ohari.vercel.app";
+const SITE_ORIGIN = "https://www.kartikohari.co.nz";
 
 /** How many recently settled sales the listings section shows. */
 const SOLD_CARDS = 6;
