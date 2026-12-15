@@ -430,12 +430,15 @@ for (const name of await fs.readdir(path.join(HERE, "assets"))) {
   await fs.copyFile(path.join(HERE, "assets", name), path.join(OUT, "assets", name));
 }
 
+// The newest post's date, so Google can see when Market news last changed.
+const newestPost = (await fs.readFile(path.join(HERE, "blog.html"), "utf8")).match(/post__date">([^<]+)</)?.[1];
+const blogUpdated = newestPost ? new Date(`${newestPost} UTC`).toISOString().slice(0, 10) : null;
 await fs.writeFile(
   path.join(OUT, "sitemap.xml"),
   `<?xml version="1.0" encoding="UTF-8"?>\n` +
     `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
     `  <url><loc>${SITE_ORIGIN}/</loc><lastmod>${new Date().toISOString().slice(0, 10)}</lastmod></url>\n` +
-    `  <url><loc>${SITE_ORIGIN}/blog</loc></url>\n` +
+    `  <url><loc>${SITE_ORIGIN}/blog</loc>${blogUpdated ? `<lastmod>${blogUpdated}</lastmod>` : ""}</url>\n` +
     `</urlset>\n`
 );
 await fs.writeFile(
