@@ -206,6 +206,20 @@ function methodLabel(l) {
 }
 
 const isUnderOffer = (l) => (l.status ?? "").toLowerCase() === "conditional";
+/**
+ * VaultRE auction times are Auckland wall-clock times with no zone
+ * ("2026-12-18T10:00:00"). Vercel builds in UTC, so a plain new Date() reads
+ * 10am as 10am UTC and prints 11pm. Adds Auckland's offset for that date.
+ */
+function withNzOffset(value) {
+  if (!value || /(Z|[+-]\d\d:?\d\d)$/.test(value)) return value;
+  const local = value.length === 10 ? `${value}T00:00:00` : value;
+  const offset = new Intl.DateTimeFormat("en-US", { timeZoneName: "longOffset", ...NZ })
+    .formatToParts(new Date(`${local}Z`))
+    .find((p) => p.type === "timeZoneName").value;
+  return local + offset.replace("GMT", "");
+}
+
 const isUpcoming = (date) => Boolean(date) && new Date(date) > new Date();
 
 /** The price line: the advertised price, else the method. */
@@ -248,7 +262,7 @@ function currentListingsHtml(listings, photoSrc) {
         : priceLine(l);
 
       return `${open}
-          <div class="home__img">${photoHtml(l, photoSrc)}<span class="${isUnderOffer(l) ? "tag--offer" : "tag--sale"}">${isUnderOffer(l) ? "Under offer" : "For sale"}</span></div>
+          <div class="home__img${l.photo ? "" : " home__img--empty"}">${photoHtml(l, photoSrc)}<span class="${isUnderOffer(l) ? "tag--offer" : "tag--sale"}">${isUnderOffer(l) ? "Under offer" : "For sale"}</span></div>
           <div class="home__meta"><span class="price">${esc(price)}</span><span>${esc(specs(l))}</span></div>
           <h3>${esc(l.address)}</h3>
           <p>${esc(l.suburb)}</p>
@@ -291,7 +305,7 @@ const recentSales = (sold) => sold.filter((s) => s.settlementDate).slice(0, SOLD
 function recentSoldHtml(sales, photoSrc) {
   const cards = sales.map(
     (s, i) => `<article class="home reveal${["", " d1", " d2"][i % 3]}">
-          <div class="home__img">${photoHtml(s, photoSrc)}<span>Sold</span></div>
+          <div class="home__img${s.photo ? "" : " home__img--empty"}">${photoHtml(s, photoSrc)}<span>Sold</span></div>
           <div class="home__meta"><span>${esc(specs(s))}</span><span>${esc(MONTH_YEAR.format(new Date(s.settlementDate)))}</span></div>
           <h3>${esc(s.address)}</h3>
           <p>${esc(s.suburb)}</p>
@@ -355,6 +369,7 @@ async function listingPhoto(url, name) {
 
 const { data, source } = await loadData();
 const stats = data.summary;
+for (const l of data.current) l.auctionDate = withNzOffset(l.auctionDate);
 
 await fs.rm(OUT, { recursive: true, force: true });
 await fs.mkdir(path.join(OUT, "assets"), { recursive: true });

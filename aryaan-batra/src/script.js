@@ -66,22 +66,6 @@
     }
   }
 
-  /* ---- Lite YouTube embed: swap facade for iframe on click ---- */
-  var video = document.getElementById('officeVideo');
-  if (video) {
-    video.addEventListener('click', function () {
-      var id = video.getAttribute('data-video-id');
-      var iframe = document.createElement('iframe');
-      iframe.setAttribute('src', 'https://www.youtube.com/embed/' + id + '?autoplay=1');
-      iframe.setAttribute('title', 'Ray White Manukau video');
-      iframe.setAttribute('allow', 'autoplay; encrypted-media; picture-in-picture');
-      iframe.setAttribute('allowfullscreen', '');
-      video.innerHTML = '';
-      video.appendChild(iframe);
-      video.classList.add('video--playing');
-    }, { once: true });
-  }
-
   /* ---- FAQ: close other items when one opens ---- */
   var faqs = document.querySelectorAll('.faq__item');
   faqs.forEach(function (item) {
