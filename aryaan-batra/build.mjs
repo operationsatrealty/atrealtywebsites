@@ -32,6 +32,13 @@ const SITE_ORIGIN = "https://aryaan-batra.vercel.app";
 
 /** How many recently settled sales the listings section shows. */
 const SOLD_CARDS = 6;
+/**
+ * Listings to leave off the site although VaultRE still has them for sale, by
+ * web ID. Fix the record in VaultRE, then delete the entry here.
+ */
+const HIDDEN_LISTINGS = new Set([
+  "MKU41905", // 1 Gillet Place, Botany Downs: no longer for sale (Dec 2026)
+]);
 /** A fallback older than this makes the build shout. */
 const SNAPSHOT_MAX_AGE_DAYS = 7;
 
@@ -368,6 +375,11 @@ async function listingPhoto(url, name) {
 /* ------------------------------------------------------------------ */
 
 const { data, source } = await loadData();
+data.current = data.current.filter((l) => {
+  const hidden = HIDDEN_LISTINGS.has(l.url?.split("/").pop());
+  if (hidden) console.warn(`[build] Hidden — ${l.address} is still for sale in VaultRE; update it there.`);
+  return !hidden;
+});
 const stats = data.summary;
 for (const l of data.current) l.auctionDate = withNzOffset(l.auctionDate);
 

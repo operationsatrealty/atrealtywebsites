@@ -46,6 +46,9 @@ the snapshot and says so in the log. Odd values (a price with no $ sign, 21 car
 spaces) are logged as `Check in VaultRE`, and left as they are for someone to fix
 at the source.
 
+To take a listing off the site while VaultRE still shows it for sale, add its web
+ID to `HIDDEN_LISTINGS` in `build.mjs`.
+
 ## Sale prices
 
 Per-address sale prices aren't shown, as on Ray White's own pages and on
