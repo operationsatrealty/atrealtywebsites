@@ -20,23 +20,13 @@
       toggle.classList.toggle('active', open);
       toggle.setAttribute('aria-expanded', String(open));
     });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') closeNav();
+    });
     nav.querySelectorAll('a').forEach(function (link) {
       link.addEventListener('click', closeNav);
     });
   }
-
-  /* ---- Sticky header shadow + scroll progress ---- */
-  var header = document.getElementById('header');
-  var progress = document.getElementById('progress');
-  function onScroll() {
-    if (header) header.classList.toggle('scrolled', window.scrollY > 8);
-    if (progress) {
-      var max = document.documentElement.scrollHeight - window.innerHeight;
-      progress.style.width = (max > 0 ? (window.scrollY / max) * 100 : 0) + '%';
-    }
-  }
-  window.addEventListener('scroll', onScroll, { passive: true });
-  onScroll();
 
   /* ---- Reveal on scroll ---- */
   var reveals = document.querySelectorAll('.reveal');
@@ -52,6 +42,28 @@
     reveals.forEach(function (el) { io.observe(el); });
   } else {
     reveals.forEach(function (el) { el.classList.add('in'); });
+  }
+
+  /* ---- Reviews: switch with the numbers, and rotate on their own ---- */
+  var voices = document.querySelectorAll('.voice');
+  var voiceBtns = document.querySelectorAll('.voice-nav button');
+  if (voices.length) {
+    var current = 0;
+    var timer;
+    var show = function (i) {
+      current = i;
+      voices.forEach(function (v, n) { v.classList.toggle('active', n === i); });
+      voiceBtns.forEach(function (b, n) { b.classList.toggle('active', n === i); });
+    };
+    voiceBtns.forEach(function (b) {
+      b.addEventListener('click', function () {
+        clearInterval(timer); // the visitor has taken over
+        show(Number(b.getAttribute('data-i')));
+      });
+    });
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      timer = setInterval(function () { show((current + 1) % voices.length); }, 7000);
+    }
   }
 
   /* ---- Lite YouTube embed: swap facade for iframe on click ---- */
@@ -79,38 +91,6 @@
       }
     });
   });
-
-  /* ---- Contact form ---- */
-  var form = document.getElementById('contactForm');
-  var note = document.getElementById('formNote');
-  if (form) {
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
-      if (!form.checkValidity()) { form.reportValidity(); return; }
-
-      var get = function (id) { var el = document.getElementById(id); return el ? el.value.trim() : ''; };
-      var name = get('name'), email = get('email'), phone = get('phone');
-      var interest = get('interest'), message = get('message');
-
-      // Deliver the enquiry to Aryaan via the visitor's email client.
-      var to = 'aryaan.batra@raywhite.com';
-      var subject = 'Website enquiry: ' + (interest || 'General') + (name ? ' — ' + name : '');
-      var body =
-        'New enquiry from Aryaan Batra’s website\n\n' +
-        'Name: ' + name + '\n' +
-        'Email: ' + email + '\n' +
-        'Phone: ' + phone + '\n' +
-        'Interested in: ' + interest + '\n\n' +
-        'Message:\n' + message + '\n';
-
-      var href = 'mailto:' + to +
-        '?subject=' + encodeURIComponent(subject) +
-        '&body=' + encodeURIComponent(body);
-
-      if (note) { note.hidden = false; }
-      window.location.href = href;
-    });
-  }
 
   /* ---- Current year in footer ---- */
   var year = document.getElementById('year');

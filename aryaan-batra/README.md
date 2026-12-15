@@ -72,7 +72,7 @@ deploys this folder.
 ```
 src/index.template.html   markup, with {{PLACEHOLDER}} slots
 src/styles.css            the styles
-src/script.js             nav, reveals, video, FAQ, contact form
+src/script.js             nav, reveals, reviews, video, FAQ
 build.mjs                 fetch → optimise images → render → dist/
 vaultre.mjs               VaultRE client (build-time only)
 data/listings.json        last good snapshot; the offline fallback

@@ -206,7 +206,6 @@ function methodLabel(l) {
 }
 
 const isUnderOffer = (l) => (l.status ?? "").toLowerCase() === "conditional";
-const statusLabel = (l) => (isUnderOffer(l) ? "Under offer" : methodLabel(l));
 const isUpcoming = (date) => Boolean(date) && new Date(date) > new Date();
 
 /** The price line: the advertised price, else the method. */
@@ -221,9 +220,13 @@ function specs(l) {
   const bits = [];
   if (l.bed) bits.push(`${l.bed} bed`);
   if (l.bath) bits.push(`${l.bath} bath`);
-  if (l.car) bits.push(`${l.car} car`);
-  return bits.map((b) => `<span>${esc(b)}</span>`).join("");
+  return bits.join(" · ");
 }
+
+const photoHtml = (l, photoSrc) =>
+  l.photo
+    ? `<img src="${esc(photoSrc(l.photo.url))}" alt="${esc(l.address)}, ${esc(l.suburb)}" loading="lazy" />`
+    : "";
 
 function currentListingsHtml(listings, photoSrc) {
   if (!listings.length) {
@@ -234,32 +237,26 @@ function currentListingsHtml(listings, photoSrc) {
   }
 
   const cards = listings
-    .map((l) => {
-      const media = l.photo
-        ? `<img class="property__img" src="${esc(photoSrc(l.photo.url))}" alt="${esc(l.address)}, ${esc(l.suburb)}" loading="lazy" />`
-        : `<div class="property__img property__img--a"></div>`;
+    .map((l, i) => {
+      const delay = ["", " d1", " d2"][i % 3];
       const open = l.url
-        ? `<a class="property reveal" href="${esc(l.url)}" target="_blank" rel="noopener">`
-        : `<article class="property reveal">`;
+        ? `<a class="home reveal${delay}" href="${esc(l.url)}" target="_blank" rel="noopener">`
+        : `<article class="home reveal${delay}">`;
       const close = l.url ? `</a>` : `</article>`;
-      const auction = isUpcoming(l.auctionDate)
-        ? `<span class="property__method">Auction · ${esc(AUCTION_SHORT.format(new Date(l.auctionDate)))}</span>`
-        : "";
+      const price = isUpcoming(l.auctionDate)
+        ? `Auction ${AUCTION_SHORT.format(new Date(l.auctionDate))}`
+        : priceLine(l);
 
       return `${open}
-          <div class="property__media">${media}<span class="property__tag${isUnderOffer(l) ? " property__tag--offer" : ""}">${esc(statusLabel(l))}</span></div>
-          <div class="property__body">
-            ${auction}
-            <h3 class="property__addr">${esc(l.address)}</h3>
-            <p class="property__suburb">${esc(l.suburb)}</p>
-            <p class="property__price">${esc(priceLine(l))}</p>
-            <p class="property__meta">${specs(l)}</p>
-          </div>
+          <div class="home__img">${photoHtml(l, photoSrc)}<span class="${isUnderOffer(l) ? "tag--offer" : "tag--sale"}">${isUnderOffer(l) ? "Under offer" : "For sale"}</span></div>
+          <div class="home__meta"><span class="price">${esc(price)}</span><span>${esc(specs(l))}</span></div>
+          <h3>${esc(l.address)}</h3>
+          <p>${esc(l.suburb)}</p>
         ${close}`;
     })
     .join("\n");
 
-  return `<div class="listings__grid">\n${cards}\n</div>`;
+  return `<div class="homes">\n${cards}\n</div>`;
 }
 
 /** The next auction day, or nothing once the last one has passed. */
@@ -277,7 +274,7 @@ function auctionBannerHtml(listings) {
       : `${esc(upcoming[0].address)}, ${esc(upcoming[0].suburb)} goes under the hammer.`;
 
   return `<div class="auction-banner reveal">
-        <span class="auction-banner__flag">Auction day</span>
+        <span class="label">Auction day</span>
         <p><strong>${esc(AUCTION_DAY.format(next))}</strong> — ${what} Come and watch the room work.</p>
       </div>`;
 }
@@ -288,23 +285,19 @@ function auctionPoint(listings) {
   return `Auction specialist — ${n} ${n === 1 ? "listing" : "listings"} heading to the room right now`;
 }
 
-function recentSoldHtml(sold, total) {
-  const cards = sold
-    .filter((s) => s.settlementDate)
-    .slice(0, SOLD_CARDS)
-    .map(
-      (s) => `<div class="sold reveal">
-          <span class="sold__badge">Settled ${esc(MONTH_YEAR.format(new Date(s.settlementDate)))}</span>
-          <strong>${esc(s.address)}</strong>
-          <span>${esc(s.suburb)}</span>
-        </div>`
-    );
+/** The sales the page shows: newest first, as VaultRE returns them. */
+const recentSales = (sold) => sold.filter((s) => s.settlementDate).slice(0, SOLD_CARDS);
 
-  return `<h3 class="listings__subhead reveal">Recently settled</h3>
-      <div class="sold__grid">
-${cards.join("\n")}
-      </div>
-      <p class="sold__note reveal">The ${cards.length} most recent of ${total} settled sales, from Ray White's own records.</p>`;
+function recentSoldHtml(sales, photoSrc) {
+  const cards = sales.map(
+    (s, i) => `<article class="home reveal${["", " d1", " d2"][i % 3]}">
+          <div class="home__img">${photoHtml(s, photoSrc)}<span>Sold</span></div>
+          <div class="home__meta"><span>${esc(specs(s))}</span><span>${esc(MONTH_YEAR.format(new Date(s.settlementDate)))}</span></div>
+          <h3>${esc(s.address)}</h3>
+          <p>${esc(s.suburb)}</p>
+        </article>`
+  );
+  return `<div class="homes">\n${cards.join("\n")}\n</div>`;
 }
 
 /* ------------------------------------------------------------------ */
@@ -368,7 +361,8 @@ await fs.mkdir(path.join(OUT, "assets"), { recursive: true });
 
 console.log("[build] Optimising images…");
 const photoMap = new Map();
-for (const [i, l] of data.current.entries()) {
+const recent = recentSales(data.sold);
+for (const [i, l] of [...data.current, ...recent].entries()) {
   if (!l.photo) continue;
   const name = (l.address || `listing-${i}`).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
   photoMap.set(l.photo.url, await listingPhoto(l.photo.url, name));
@@ -386,7 +380,7 @@ const replacements = {
   AUCTION_POINT: esc(auctionPoint(data.current)),
   AUCTION_BANNER: auctionBannerHtml(data.current),
   CURRENT_LISTINGS: currentListingsHtml(data.current, photoSrc),
-  RECENT_SOLD: recentSoldHtml(data.sold, stats.soldCount),
+  RECENT_SOLD: recentSoldHtml(recent, photoSrc),
 };
 
 let html = await fs.readFile(path.join(HERE, "src", "index.template.html"), "utf8");

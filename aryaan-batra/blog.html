@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>South &amp; Central Auckland Market News | Aryaan Batra — Ray White Manukau</title>
   <meta name="description" content="Plain-English updates on the South Auckland and Central Auckland property market from Aryaan Batra, Ray White Manukau. REINZ data, auction results, interest rates and what they mean for you." />
-  <meta name="theme-color" content="#FFE512" />
+  <meta name="theme-color" content="#353537" />
 
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://aryaan-batra.vercel.app/blog" />
@@ -17,42 +17,28 @@
   <link rel="icon" type="image/png" href="assets/favicon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body>
-  <div class="progress" id="progress" aria-hidden="true"></div>
-
-  <!-- ================= TOP UTILITY BAR ================= -->
-  <div class="topbar">
-    <div class="container topbar__inner">
-      <span class="topbar__item">Licensee Salesperson · Ray White Manukau</span>
-      <div class="topbar__contact">
-        <a href="tel:+64224279226" class="topbar__link">📞 022 427 9226</a>
-        <a href="mailto:aryaan.batra@raywhite.com" class="topbar__link">✉ aryaan.batra@raywhite.com</a>
-      </div>
-    </div>
-  </div>
-
+<body id="home">
   <!-- ================= HEADER / NAV ================= -->
   <header class="header" id="header">
     <div class="container header__inner">
-      <a href="/" class="header__logo" aria-label="Ray White Manukau home">
-        <img src="assets/raywhite-logo.png" alt="Ray White" />
-        <span class="header__office">Manukau</span>
+      <a href="/" class="brand" aria-label="Aryaan Batra, Ray White Manukau: home">
+        <img src="assets/raywhite-mark.png" alt="Ray White" />
+        <span class="label">Ray White Manukau</span>
       </a>
 
       <nav class="nav" id="nav">
-        <a href="/#about" class="nav__link">About</a>
-        <a href="/#services" class="nav__link">How I help</a>
-        <a href="/#listings" class="nav__link">Listings</a>
-        <a href="/#reviews" class="nav__link">Reviews</a>
-        <a href="blog" class="nav__link">Market news</a>
-        <a href="/#contact" class="nav__link">Contact</a>
-        <a href="/#contact" class="btn btn--primary nav__cta">Free appraisal</a>
+        <a href="/#about" class="label">About</a>
+        <a href="/#listings" class="label">For sale</a>
+        <a href="/#sold" class="label">Sold</a>
+        <a href="/#reviews" class="label">Reviews</a>
+        <a href="blog" class="label">Market news</a>
+        <a href="/#contact" class="btn btn--solid">Book an appraisal</a>
       </nav>
 
-      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+      <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-controls="nav" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
     </div>
@@ -61,14 +47,14 @@
   <!-- ================= BLOG HERO ================= -->
   <section class="blog-hero">
     <div class="container">
-      <span class="eyebrow">Market news · South &amp; Central Auckland</span>
-      <h1>What's actually happening out there.</h1>
+      <span class="label label--rule">Market news · South &amp; Central Auckland</span>
+      <h1 class="serif">What's actually happening <em>out there</em></h1>
       <p>Plain-English updates on the Auckland market, written from the numbers the industry actually uses: REINZ monthly data, auction results, Reserve Bank decisions and rental statistics. Every figure is sourced, so you can check it yourself.</p>
     </div>
   </section>
 
   <!-- ================= POSTS ================= -->
-  <section class="section" style="padding-top: 40px;">
+  <section class="posts">
     <div class="container">
 
       <article class="post">
@@ -115,46 +101,61 @@
 
       <p class="blog-disclaimer">Market figures are as at publication date and belong to the cited sources. This page is general information, not financial advice. For advice on your own situation, talk to your bank or adviser — and for what it means for your property specifically, talk to me.</p>
 
-      <div class="listings__cta reveal in" style="justify-content: center; margin-top: 40px;">
-        <a href="/#contact" class="btn btn--primary">Ask me what this means for your home</a>
-        <a href="tel:+64224279226" class="btn btn--ghost">Call 022 427 9226</a>
+      <div class="posts__cta">
+        <a href="/#contact" class="btn btn--solid">Ask me what this means for your home</a>
+        <a href="tel:+64224279226" class="btn btn--dark">Call 022 427 9226</a>
       </div>
     </div>
   </section>
 
   <!-- ================= FOOTER ================= -->
   <footer class="footer">
-    <div class="container footer__inner">
-      <div class="footer__brand">
-        <img src="assets/raywhite-mark.png" alt="Ray White Manukau" class="footer__logo" />
-        <p>Aryaan Batra — Licensee Salesperson.<br />Ray White Manukau, proudly part of the A T Realty group, South &amp; Central Auckland.</p>
+    <div class="container">
+      <div class="footer__top">
+        <div>
+          <img src="assets/raywhite-mark.png" alt="Ray White" class="footer__mark" />
+          <p class="footer__name">Aryaan Batra</p>
+          <p>Licensee Salesperson, Ray White Manukau</p>
+        </div>
+        <div>
+          <h4 class="label">Contact</h4>
+          <ul>
+            <li><a href="tel:+64224279226">022 427 9226</a></li>
+            <li><a href="mailto:aryaan.batra@raywhite.com">aryaan.batra@raywhite.com</a></li>
+            <li><a href="https://www.raywhite.co.nz/aryaan-batra/real-estate-agent/ab212414384" target="_blank" rel="noopener">Ray White profile</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="label">Explore</h4>
+          <ul>
+            <li><a href="/#about">About Aryaan</a></li>
+            <li><a href="/#services">How Aryaan sells</a></li>
+            <li><a href="/#listings">For sale</a></li>
+            <li><a href="/#faq">FAQ</a></li>
+            <li><a href="blog">Market news</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="label">Our offices</h4>
+          <ul>
+            <li>Manukau<br />603 Great South Road</li>
+            <li>Manurewa<br />182 Great South Road</li>
+            <li>Māngere Bridge<br />20 Coronation Road</li>
+            <li>Auckland Central<br />200 Victoria Street West</li>
+          </ul>
+        </div>
       </div>
-      <div class="footer__col">
-        <h4>Explore</h4>
-        <a href="/#about">About Aryaan</a>
-        <a href="/#services">How I help</a>
-        <a href="/#listings">Listings</a>
-        <a href="/#reviews">Reviews</a>
-        <a href="blog">Market news</a>
-        <a href="/#contact">Contact</a>
-      </div>
-      <div class="footer__col">
-        <h4>Ray White A T Realty offices</h4>
-        <span>Manukau · 603 Great South Road</span>
-        <span>Manurewa · 182 Great South Road</span>
-        <span>Māngere Bridge · 20 Coronation Road</span>
-        <span>Auckland Central · 246 Queen Street</span>
-      </div>
-    </div>
-    <div class="footer__bar">
-      <div class="container footer__bar-inner">
-        <span>© <span id="year"></span> Aryaan Batra · Ray White Manukau</span>
-        <span>A T Realty Limited Licensed (REAA 2008)</span>
+      <div class="footer__legal">
+        <span>© <span id="year"></span> A T Realty Limited, Licensed (REAA 2008). Ray White Manukau.</span>
+        <a href="#home">Back to top</a>
       </div>
     </div>
   </footer>
 
-  <a href="tel:+64224279226" class="fab" aria-label="Call Aryaan Batra">📞</a>
+  <div class="callbar">
+    <a href="tel:+64224279226">Call Aryaan</a>
+    <a href="/#contact">Appraisal</a>
+  </div>
 
   <script src="script.js"></script>
 </body>
