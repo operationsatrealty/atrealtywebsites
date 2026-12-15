@@ -36,9 +36,7 @@ const SOLD_CARDS = 6;
  * Listings to leave off the site although VaultRE still has them for sale, by
  * web ID. Fix the record in VaultRE, then delete the entry here.
  */
-const HIDDEN_LISTINGS = new Set([
-  "MKU41905", // 1 Gillet Place, Botany Downs: no longer for sale (Dec 2026)
-]);
+const HIDDEN_LISTINGS = new Set([]);
 /** A fallback older than this makes the build shout. */
 const SNAPSHOT_MAX_AGE_DAYS = 7;
 
