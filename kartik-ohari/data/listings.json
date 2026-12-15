@@ -1,0 +1,1071 @@
+{
+  "email": "kartik.ohari@raywhite.com",
+  "current": [
+    {
+      "id": 27172828,
+      "address": "1/14 Ririno Place",
+      "suburb": "Manurewa",
+      "displayPrice": "Auction (unless sold prior)",
+      "searchPrice": null,
+      "status": "listing",
+      "method": {
+        "name": "Auction"
+      },
+      "auctionDate": "2026-12-18T10:00:00",
+      "modified": "2026-12-14T21:12:35+00:00",
+      "bed": 2,
+      "bath": 1,
+      "car": null,
+      "photo": {
+        "url": "https://propertyphotos.vaultre.com.au/3596/232048422__1796241909-195021-001Open2viewID615596-114RirinoPlace.jpg",
+        "width": 4460,
+        "height": 2873
+      },
+      "url": "https://rwmanukau.co.nz/MKU52023",
+      "office": "manukau"
+    },
+    {
+      "id": 38460854,
+      "address": "9A Hollinbrigg Place",
+      "suburb": "Manurewa",
+      "displayPrice": "Set Date of Sale",
+      "searchPrice": null,
+      "status": "listing",
+      "method": {
+        "name": "Set Sale Date"
+      },
+      "auctionDate": null,
+      "modified": "2026-12-13T04:45:30+00:00",
+      "bed": 3,
+      "bath": 2,
+      "car": 1,
+      "photo": {
+        "url": "https://propertyphotos.vaultre.com.au/3593/230207571__1795380657-12055-0-01.jpg",
+        "width": 4000,
+        "height": 2667
+      },
+      "url": "https://rwmangerebridge.co.nz/MGB31478",
+      "office": "mangere-bridge"
+    }
+  ],
+  "sold": [
+    {
+      "id": 37759027,
+      "address": "30 Topland Drive",
+      "suburb": "Flat Bush",
+      "settlementDate": "2026-11-27",
+      "bed": 4,
+      "bath": 3,
+      "car": null,
+      "photo": null,
+      "url": "https://rwmanukau.co.nz/MKU51425",
+      "office": "manukau"
+    },
+    {
+      "id": 37237633,
+      "address": "109 Rosier Road",
+      "suburb": "Glen Eden",
+      "settlementDate": "2026-11-20",
+      "bed": 3,
+      "bath": 1,
+      "car": null,
+      "photo": {
+        "url": "https://propertyphotos.vaultre.com.au/3596/218035183__1788836721-75514-Images18.JPG",
+        "width": 4853,
+        "height": 3640
+      },
+      "url": "https://rwmanukau.co.nz/MKU50892",
+      "office": "manukau"
+    },
+    {
+      "id": 36679417,
+      "address": "10 Cooper Place",
+      "suburb": "Papakura",
+      "settlementDate": "2026-11-13",
+      "bed": 4,
+      "bath": 3,
+      "car": null,
+      "photo": {
+        "url": "https://propertyphotos.vaultre.com.au/3596/210850359__1784770273-58140-FFPS12.png",
+        "width": 2528,
+        "height": 1696
+      },
+      "url": "https://rwmanukau.co.nz/MKU50383",
+      "office": "manukau"
+    },
+    {
+      "id": 36669439,
+      "address": "2/509 Weymouth Road",
+      "suburb": "Weymouth",
+      "settlementDate": "2026-10-15",
+      "bed": 2,
+      "bath": 1,
+      "car": null,
+      "photo": {
+        "url": "https://propertyphotos.vaultre.com.au/3596/213293105__1785975439-45852-DSC03209.JPG",
+        "width": 8462,
+        "height": 6346
+      },
+      "url": "https://rwmanukau.co.nz/MKU50410",
+      "office": "manukau"
+    },
+    {
+      "id": 36679458,
+      "address": "8 Elder Place",
+      "suburb": "Massey",
+      "settlementDate": "2026-09-11",
+      "bed": 4,
+      "bath": 2,
+      "car": 1,
+      "photo": {
+        "url": "https://propertyphotos.vaultre.com.au/3596/210831215__1784766513-34944-FFPS8.png",
+        "width": 2400,
+        "height": 1792
+      },
+      "url": "https://rwmanukau.co.nz/MKU50382",
+      "office": "manukau"
+    },
+    {
+      "id": 35604460,
+      "address": "113 Finlayson Avenue",
+      "suburb": "Clendon Park",
+      "settlementDate": "2026-08-31",
+      "bed": 3,
+      "bath": 1,
+      "car": null,
+      "photo": {
+        "url": "https://propertyphotos.vaultre.com.au/3596/205939973__1781574719-49555-Addaheading.png",
+        "width": 1448,
+        "height": 1086
+      },
+      "url": "https://rwmanukau.co.nz/MKU49140",
+      "office": "manukau"
+    },
+    {
+      "id": 34455245,
+      "address": "5 Margaret Street",
+      "suburb": "Papakura",
+      "settlementDate": "2026-07-30",
+      "bed": 5,
+      "bath": 3,
+      "car": 2,
+      "photo": {
+        "url": "https://propertyphotos.vaultre.com.au/3596/197681758__1776744240-83022-DJI202604191558140086D.jpg",
+        "width": 8194,
+        "height": 6144
+      },
+      "url": "https://rwmanukau.co.nz/MKU48853",
+      "office": "manukau"
+    },
+    {
+      "id": 32035108,
+      "address": "23 Brownlie Crescent",
+      "suburb": "Huntly",
+      "settlementDate": "2026-07-24",
+      "bed": 3,
+      "bath": 1,
+      "car": 2,
+      "photo": {
+        "url": "https://propertyphotos.vaultre.com.au/3596/192358527__1773694338-18711-DJI0869.jpg",
+        "width": 5472,
+        "height": 3648
+      },
+      "url": "https://rwmanukau.co.nz/MKU47369",
+      "office": "manukau"
+    },
+    {
+      "id": 32035105,
+      "address": "21 Brownlie Crescent",
+      "suburb": "Huntly",
+      "settlementDate": "2026-07-24",
+      "bed": 3,
+      "bath": 1,
+      "car": 1,
+      "photo": {
+        "url": "https://propertyphotos.vaultre.com.au/3596/192359230__1773694439-18739-DJI0864-Edit.jpg",
+        "width": 5472,
+        "height": 3648
+      },
+      "url": "https://rwmanukau.co.nz/MKU47368",
+      "office": "manukau"
+    },
+    {
+      "id": 34108201,
+      "address": "16 Hamilton Road",
+      "suburb": "Papatoetoe",
+      "settlementDate": "2026-07-07",
+      "bed": 5,
+      "bath": 2,
+      "car": 3,
+      "photo": {
+        "url": "https://propertyphotos.vaultre.com.au/3596/206630146__1782084218-35425-ChatGPTImageJun222026111133AM.png",
+        "width": 1451,
+        "height": 1084
+      },
+      "url": "https://rwmanukau.co.nz/MKU49141",
+      "office": "manukau"
+    },
+    {
+      "id": 35685737,
+      "address": "79 Michael Bosher Way",
+      "suburb": "Flat Bush",
+      "settlementDate": "2026-06-26",
+      "bed": 6,
+      "bath": 3,
+      "car": 2,
+      "photo": {
+        "url": "https://propertyphotos.vaultre.com.au/3596/202981276__1779748133-16471-137426921-325-17photoprint.jpg",
+        "width": 4500,
+        "height": 3000
+      },
+      "url": "https://rwmanukau.co.nz/MKU49226",
+      "office": "manukau"
+    },
+    {
+      "id": 30785694,
+      "address": "26 Ashlynne Avenue",
+      "suburb": "Papatoetoe",
+      "settlementDate": "2026-06-09",
+      "bed": 4,
+      "bath": 1,
+      "car": 2,
+      "photo": {
+        "url": "https://propertyphotos.vaultre.com.au/3596/175456350__1763436605-81194-26AshlynneAve.jpg",
+        "width": 4500,
+        "height": 3000
+      },
+      "url": "https://rwmanukau.co.nz/MKU46877",
+      "office": "manukau"
+    },
+    {
+      "id": 34108529,
+      "address": "20 Rukumoana Place",
+      "suburb": "Clendon Park",
+      "settlementDate": "2026-05-26",
+      "bed": 3,
+      "bath": 1,
+      "car": 1,
+      "photo": {
+        "url": "https://propertyphotos.vaultre.com.au/3596/194702092__1774909011-29270-FFPS1.png",
+        "width": 2400,
+        "height": 1792
+      },
+      "url": "https://rwmanukau.co.nz/MKU48637",
+      "office": "manukau"
+    },
+    {
+      "id": 34454802,
+      "address": "10 Lynn Place",
+      "suburb": "Ōtara",
+      "settlementDate": "2026-05-15",
+      "bed": 4,
+      "bath": 2,
+      "car": null,
+      "photo": {
+        "url": "https://propertyphotos.vaultre.com.au/3596/193218738__1773969184-54118-DSC09692.jpg",
+        "width": 8461,
+        "height": 6345
+      },
+      "url": "https://rwmanukau.co.nz/MKU48336",
+      "office": "manukau"
+    },
+    {
+      "id": 14401765,
+      "address": "20 Anglers Way",
+      "suburb": "Wattle Downs",
+      "settlementDate": "2026-03-31",
+      "bed": 3,
+      "bath": 1,
+      "car": 1,
+      "photo": {
+        "url": "https://propertyphotos.vaultre.com.au/3596/189478252__1772353503-80255-20Anglersway14.jpg",
+        "width": 4608,
+        "height": 3072
+      },
+      "url": "https://rwmanukau.co.nz/MKU46808",
+      "office": "manukau"
+    },
+    {
+      "id": 33452889,
+      "address": "6 Biplane Street",
+      "suburb": "Takanini",
+      "settlementDate": "2026-03-06",
+      "bed": 4,
+      "bath": 2,
+      "car": 2,
+      "photo": {
+        "url": "https://propertyphotos.vaultre.com.au/3596/180526936__1766012621-34307-DSC08702.jpg",
+        "width": 9533,
+        "height": 6356
+      },
+      "url": "https://rwmanukau.co.nz/MKU47392",
+      "office": "manukau"
+    },
+    {
+      "id": 32598124,
+      "address": "3 Browning Street",
+      "suburb": "Papatoetoe",
+      "settlementDate": "2026-02-04",
+      "bed": null,
+      "bath": null,
+      "car": null,
+      "photo": null,
+      "url": "https://rwmanukau.co.nz/MKU46737",
+      "office": "manukau"
+    },
+    {
+      "id": 32598078,
+      "address": "63 Waipipi Wharf Road",
+      "suburb": "Pollock",
+      "settlementDate": "2026-01-30",
+      "bed": null,
+      "bath": null,
+      "car": null,
+      "photo": null,
+      "url": "https://rwmanukau.co.nz/MKU46736",
+      "office": "manukau"
+    },
+    {
+      "id": 29221080,
+      "address": "9 View Road",
+      "suburb": "Papakura",
+      "settlementDate": "2026-01-29",
+      "bed": 10,
+      "bath": 5,
+      "car": 2,
+      "photo": {
+        "url": "https://propertyphotos.vaultre.com.au/3596/143932281__1744593506-39890-TheDay9.0-PropertywithLogo12.jpg",
+        "width": 4500,
+        "height": 3000
+      },
+      "url": "https://rwmanukau.co.nz/MKU44096",
+      "office": "manukau"
+    },
+    {
+      "id": 32042213,
+      "address": "12 Crispian Place",
+      "suburb": "Weymouth",
+      "settlementDate": "2026-01-22",
+      "bed": 3,
+      "bath": 1,
+      "car": 2,
+      "photo": {
+        "url": "https://propertyphotos.vaultre.com.au/3596/165645823__1759182843-12488-DJI0821-Edit.jpg",
+        "width": 5472,
+        "height": 3648
+      },
+      "url": "https://rwmanukau.co.nz/MKU46217",
+      "office": "manukau"
+    },
+    {
+      "id": 27557220,
+      "address": "9/31 Mahalo Avenue",
+      "suburb": "Wiri",
+      "settlementDate": "2025-11-20",
+      "bed": 2,
+      "bath": 1,
+      "car": null,
+      "photo": {
+        "url": "https://propertyphotos.vaultre.com.au/3596/153159019__1750994367-58166-02.JPG",
+        "width": 4400,
+        "height": 2935
+      },
+      "url": "https://rwmanukau.co.nz/MKU42097",
+      "office": "manukau"
+    },
+    {
+      "id": 18866088,
+      "address": "5 Manston Road",
+      "suburb": "Māngere",
+      "settlementDate": "2025-11-04",
+      "bed": 5,
+      "bath": 2,
+      "car": 2,
+      "photo": {
+        "url": "https://propertyphotos.vaultre.com.au/3596/134365752__1738719161-153997-DJI0157.jpg",
+        "width": 4000,
+        "height": 2250
+      },
+      "url": "https://rwmanukau.co.nz/MKU42403",
+      "office": "manukau"
+    },
+    {
+      "id": 32269487,
+      "address": "32 Royston Street",
+      "suburb": "Rosehill",
+      "settlementDate": "2025-10-24",
+      "bed": 3,
+      "bath": 3,
+      "car": 2,
+      "photo": null,
+      "url": "https://rwmanukau.co.nz/MKU46373",
+      "office": "manukau"
+    },
+    {
+      "id": 30382792,
+      "address": "61 Charntay Avenue",
+      "suburb": "Clover Park",
+      "settlementDate": "2025-09-29",
+      "bed": 3,
+      "bath": 1,
+      "car": 2,
+      "photo": {
+        "url": "https://propertyphotos.vaultre.com.au/3596/151587184__1750031708-26252-BoundaryLines2-FrameFusion.jpg",
+        "width": 3397,
+        "height": 2548
+      },
+      "url": "https://rwmanukau.co.nz/MKU45039",
+      "office": "manukau"
+    },
+    {
+      "id": 30378113,
+      "address": "15 Wingfield Road",
+      "suburb": "Pokeno",
+      "settlementDate": "2025-08-08",
+      "bed": 5,
+      "bath": 3,
+      "car": 2,
+      "photo": {
+        "url": "https://propertyphotos.vaultre.com.au/3596/152038544__1750283894-33091-01.JPG",
+        "width": 4400,
+        "height": 2934
+      },
+      "url": "https://rwmanukau.co.nz/MKU45031",
+      "office": "manukau"
+    },
+    {
+      "id": 29695831,
+      "address": "18 Canmore Street",
+      "suburb": "Pokeno",
+      "settlementDate": "2025-07-31",
+      "bed": 4,
+      "bath": 2,
+      "car": 2,
+      "photo": {
+        "url": "https://propertyphotos.vaultre.com.au/3596/147624809__1747107485-58877-18CanmoreStreetPokeno-14.jpg",
+        "width": 4500,
+        "height": 2751
+      },
+      "url": "https://rwmanukau.co.nz/MKU44523",
+      "office": "manukau"
+    },
+    {
+      "id": 21538262,
+      "address": "20 Becker Drive",
+      "suburb": "Weymouth",
+      "settlementDate": "2025-07-29",
+      "bed": 3,
+      "bath": 1,
+      "car": 2,
+      "photo": {
+        "url": "https://propertyphotos.vaultre.com.au/3596/134084902__1738623541-117512-DSC4095-HDR2.jpg",
+        "width": 2508,
+        "height": 1672
+      },
+      "url": "https://rwmanukau.co.nz/MKU40972",
+      "office": "manukau"
+    },
+    {
+      "id": 28717933,
+      "address": "13C Pokeno Road",
+      "suburb": "Pokeno",
+      "settlementDate": "2025-07-11",
+      "bed": 4,
+      "bath": 2,
+      "car": 2,
+      "photo": null,
+      "url": "https://rwmanukau.co.nz/MKU43490",
+      "office": "manukau"
+    },
+    {
+      "id": 28786454,
+      "address": "8 Mcneish Place",
+      "suburb": "Pokeno",
+      "settlementDate": "2025-05-09",
+      "bed": 4,
+      "bath": 2,
+      "car": 2,
+      "photo": {
+        "url": "https://propertyphotos.vaultre.com.au/3596/140364829__1742425780-130064-8mcneish.jpg",
+        "width": 1500,
+        "height": 1028
+      },
+      "url": "https://rwmanukau.co.nz/MKU43644",
+      "office": "manukau"
+    },
+    {
+      "id": 26735629,
+      "address": "2/12 Templeton Place",
+      "suburb": "Clendon Park",
+      "settlementDate": "2025-04-30",
+      "bed": 3,
+      "bath": 1,
+      "car": 1,
+      "photo": {
+        "url": "https://propertyphotos.vaultre.com.au/3596/136192422__1739922686-137683-016Open2viewID588235-212templetonplace.jpg",
+        "width": 5333,
+        "height": 4000
+      },
+      "url": "https://rwmanukau.co.nz/MKU43006",
+      "office": "manukau"
+    },
+    {
+      "id": 28368799,
+      "address": "57 Rosehill Drive",
+      "suburb": "Rosehill",
+      "settlementDate": "2025-04-18",
+      "bed": 3,
+      "bath": 1,
+      "car": 2,
+      "photo": {
+        "url": "https://propertyphotos.vaultre.com.au/3596/134869332__1739158015-177631-DJI0172.jpg",
+        "width": 3772,
+        "height": 2004
+      },
+      "url": "https://rwmanukau.co.nz/MKU42854",
+      "office": "manukau"
+    },
+    {
+      "id": 27867763,
+      "address": "4 Earlywood Road",
+      "suburb": "Takanini",
+      "settlementDate": "2025-03-20",
+      "bed": 4,
+      "bath": 3,
+      "car": 2,
+      "photo": {
+        "url": "https://propertyphotos.vaultre.com.au/3596/131934313__1737516471-157855-DSC2300-HDR-2-Edit.jpg",
+        "width": 5979,
+        "height": 3986
+      },
+      "url": "https://rwmanukau.co.nz/MKU42297",
+      "office": "manukau"
+    },
+    {
+      "id": 26872487,
+      "address": "27 Antrim Crescent",
+      "suburb": "Ōtara",
+      "settlementDate": "2025-02-19",
+      "bed": null,
+      "bath": null,
+      "car": null,
+      "photo": null,
+      "url": "https://rwmanukau.co.nz/MKU40769",
+      "office": "manukau"
+    },
+    {
+      "id": 26630792,
+      "address": "4 Richard Frederick Way",
+      "suburb": "Ramarama",
+      "settlementDate": "2025-01-31",
+      "bed": null,
+      "bath": 7,
+      "car": 10,
+      "photo": null,
+      "url": "https://rwmanukau.co.nz/MKU40546",
+      "office": "manukau"
+    },
+    {
+      "id": 25325791,
+      "address": "67 Cargill Street",
+      "suburb": "Papakura",
+      "settlementDate": "2025-01-31",
+      "bed": 5,
+      "bath": 2,
+      "car": 1,
+      "photo": {
+        "url": "https://propertyphotos.vaultre.com.au/3596/110383060__1726615642-33520-DJI0315.jpg",
+        "width": 5464,
+        "height": 3640
+      },
+      "url": "https://rwmanukau.co.nz/MKU39375",
+      "office": "manukau"
+    },
+    {
+      "id": 26735629,
+      "address": "2/12 Templeton Place",
+      "suburb": "Clendon Park",
+      "settlementDate": "2025-01-20",
+      "bed": 3,
+      "bath": 1,
+      "car": 1,
+      "photo": {
+        "url": "https://propertyphotos.vaultre.com.au/3596/136192422__1739922686-137683-016Open2viewID588235-212templetonplace.jpg",
+        "width": 5333,
+        "height": 4000
+      },
+      "url": "https://rwmanukau.co.nz/MKU40664",
+      "office": "manukau"
+    },
+    {
+      "id": 27125356,
+      "address": "38 Orion Street",
+      "suburb": "Papakura",
+      "settlementDate": "2024-12-19",
+      "bed": 3,
+      "bath": 1,
+      "car": 2,
+      "photo": {
+        "url": "https://propertyphotos.vaultre.com.au/3596/120049175__1730846229-125814-031Open2viewID583577-38OrionStreet.jpg",
+        "width": 6000,
+        "height": 4000
+      },
+      "url": "https://rwmanukau.co.nz/MKU41719",
+      "office": "manukau"
+    },
+    {
+      "id": 25491735,
+      "address": "22 Fort Lincoln Loop",
+      "suburb": "Karaka",
+      "settlementDate": "2024-11-13",
+      "bed": 3,
+      "bath": 2,
+      "car": 1,
+      "photo": {
+        "url": "https://propertyphotos.vaultre.com.au/3596/103610258__1723421819-33240-006Open2viewID579680-22FORTLINCOLNLOOPKARAKA.jpg",
+        "width": 6000,
+        "height": 4000
+      },
+      "url": "https://rwmanukau.co.nz/MKU39334",
+      "office": "manukau"
+    },
+    {
+      "id": 18393026,
+      "address": "Lots 1,2 & 3/9 Fitzroy Street",
+      "suburb": "Papatoetoe",
+      "settlementDate": "2024-10-07",
+      "bed": 10,
+      "bath": 5,
+      "car": null,
+      "photo": {
+        "url": "https://propertyphotos.vaultre.com.au/3596/81579076__1707864717-182062-mmexport1707859814607.jpg",
+        "width": 1706,
+        "height": 1280
+      },
+      "url": "https://rwmanukau.co.nz/MKU36525",
+      "office": "manukau"
+    },
+    {
+      "id": 22571931,
+      "address": "Lot 4/9 Fitzroy Street",
+      "suburb": "Papatoetoe",
+      "settlementDate": "2024-10-07",
+      "bed": 10,
+      "bath": 5,
+      "car": null,
+      "photo": {
+        "url": "https://propertyphotos.vaultre.com.au/3596/1707946989-1-mmexport1707859814607.jpg",
+        "width": 1706,
+        "height": 1280
+      },
+      "url": "https://rwmanukau.co.nz/MKU36994",
+      "office": "manukau"
+    },
+    {
+      "id": 22571961,
+      "address": "Lot 5/9 Fitzroy Street",
+      "suburb": "Papatoetoe",
+      "settlementDate": "2024-10-07",
+      "bed": 10,
+      "bath": 5,
+      "car": null,
+      "photo": {
+        "url": "https://propertyphotos.vaultre.com.au/3596/1707947822-1-mmexport1707859814607.jpg",
+        "width": 1706,
+        "height": 1280
+      },
+      "url": "https://rwmanukau.co.nz/MKU36995",
+      "office": "manukau"
+    },
+    {
+      "id": 23721241,
+      "address": "10 Gambare Place",
+      "suburb": "Wattle Downs",
+      "settlementDate": "2024-09-30",
+      "bed": 5,
+      "bath": 2,
+      "car": null,
+      "photo": {
+        "url": "https://propertyphotos.vaultre.com.au/3596/104278437__1723695479-68721-020Open2viewID579683-10GambarePlacemanurewa.jpg",
+        "width": 6000,
+        "height": 4000
+      },
+      "url": "https://rwmanukau.co.nz/MKU39608",
+      "office": "manukau"
+    },
+    {
+      "id": 26041373,
+      "address": "46a Redoubt Road",
+      "suburb": "Goodwood Heights",
+      "settlementDate": "2024-09-10",
+      "bed": 4,
+      "bath": 3,
+      "car": null,
+      "photo": null,
+      "url": "https://rwmanukau.co.nz/MKU40037",
+      "office": "manukau"
+    },
+    {
+      "id": 25171075,
+      "address": "6 Chichester Drive",
+      "suburb": "Papakura",
+      "settlementDate": "2024-09-10",
+      "bed": 3,
+      "bath": 1,
+      "car": 1,
+      "photo": {
+        "url": "https://propertyphotos.vaultre.com.au/3596/100414496__1721700395-48725-6KartikOhari-2.jpg",
+        "width": 4500,
+        "height": 3000
+      },
+      "url": "https://rwmanukau.co.nz/MKU39216",
+      "office": "manukau"
+    },
+    {
+      "id": 23949878,
+      "address": "18 Dalray Avenue",
+      "suburb": "Takanini",
+      "settlementDate": "2024-08-21",
+      "bed": 4,
+      "bath": 2,
+      "car": 1,
+      "photo": {
+        "url": "https://propertyphotos.vaultre.com.au/3596/93823936__1717632314-28654-DSC09270.jpg",
+        "width": 4240,
+        "height": 2832
+      },
+      "url": "https://rwmanukau.co.nz/MKU38142",
+      "office": "manukau"
+    },
+    {
+      "id": 22001098,
+      "address": "42A Evans Road",
+      "suburb": "Weymouth",
+      "settlementDate": "2024-07-16",
+      "bed": 3,
+      "bath": 1,
+      "car": 1,
+      "photo": {
+        "url": "https://propertyphotos.vaultre.com.au/3596/80420043__1706743860-2773-42EvansRoad-Twilight2.jpg",
+        "width": 4000,
+        "height": 2667
+      },
+      "url": "https://rwmanukau.co.nz/MKU36803",
+      "office": "manukau"
+    },
+    {
+      "id": 22135748,
+      "address": "34 Kapia Drive",
+      "suburb": "Takanini",
+      "settlementDate": "2024-07-05",
+      "bed": 4,
+      "bath": 2,
+      "car": 1,
+      "photo": {
+        "url": "https://propertyphotos.vaultre.com.au/3596/91698643__1716235880-12854-24kapiaDrive-2.jpg",
+        "width": 4500,
+        "height": 3000
+      },
+      "url": "https://rwmanukau.co.nz/MKU36748",
+      "office": "manukau"
+    },
+    {
+      "id": 23721241,
+      "address": "10 Gambare Place",
+      "suburb": "Wattle Downs",
+      "settlementDate": "2024-07-01",
+      "bed": 5,
+      "bath": 2,
+      "car": null,
+      "photo": {
+        "url": "https://propertyphotos.vaultre.com.au/3596/104278437__1723695479-68721-020Open2viewID579683-10GambarePlacemanurewa.jpg",
+        "width": 6000,
+        "height": 4000
+      },
+      "url": "https://rwmanukau.co.nz/MKU38002",
+      "office": "manukau"
+    },
+    {
+      "id": 10588311,
+      "address": "16 Volante Avenue",
+      "suburb": "Wattle Downs",
+      "settlementDate": "2024-04-30",
+      "bed": 3,
+      "bath": 1,
+      "car": 2,
+      "photo": {
+        "url": "https://propertyphotos.vaultre.com.au/3596/73493256__1696900649-15524-CopyofCopyofUntitled30002000px3.png",
+        "width": 3000,
+        "height": 2000
+      },
+      "url": "https://rwmanukau.co.nz/MKU36274",
+      "office": "manukau"
+    },
+    {
+      "id": 21929777,
+      "address": "1/10 Etherton Drive",
+      "suburb": "Weymouth",
+      "settlementDate": "2024-04-18",
+      "bed": 3,
+      "bath": 1,
+      "car": 1,
+      "photo": {
+        "url": "https://propertyphotos.vaultre.com.au/3596/83930018__1709770068-37290-1-10EthertonDrive-8.jpg",
+        "width": 4500,
+        "height": 3000
+      },
+      "url": "https://rwmanukau.co.nz/MKU37242",
+      "office": "manukau"
+    },
+    {
+      "id": 22471698,
+      "address": "26 Kapowai Boulevard",
+      "suburb": "Takanini",
+      "settlementDate": "2024-03-28",
+      "bed": 3,
+      "bath": 2,
+      "car": null,
+      "photo": {
+        "url": "https://propertyphotos.vaultre.com.au/3596/80911865__1707346599-15917-02.JPG",
+        "width": 4400,
+        "height": 2935
+      },
+      "url": "https://rwmanukau.co.nz/MKU36873",
+      "office": "manukau"
+    },
+    {
+      "id": 22460562,
+      "address": "25 William Avenue",
+      "suburb": "Manurewa",
+      "settlementDate": "2024-02-23",
+      "bed": 4,
+      "bath": 2,
+      "car": null,
+      "photo": null,
+      "url": "https://rwmanukau.co.nz/MKU36859",
+      "office": "manukau"
+    },
+    {
+      "id": 17610498,
+      "address": "6 Lipscombe Avenue",
+      "suburb": "Papatoetoe",
+      "settlementDate": "2024-02-20",
+      "bed": 3,
+      "bath": 1,
+      "car": null,
+      "photo": {
+        "url": "https://propertyphotos.vaultre.com.au/3596/74299075__1697593793-28378-CopyofCopyofUntitled30002000px4.png",
+        "width": 3000,
+        "height": 2000
+      },
+      "url": "https://rwmanukau.co.nz/MKU36339",
+      "office": "manukau"
+    },
+    {
+      "id": 21392218,
+      "address": "37 Seaward Place",
+      "suburb": "Wattle Downs",
+      "settlementDate": "2024-02-19",
+      "bed": 3,
+      "bath": 1,
+      "car": 1,
+      "photo": {
+        "url": "https://propertyphotos.vaultre.com.au/3596/76113492__1700101098-9239-CopyofCopyofCopyofUntitled30002000px.png",
+        "width": 3000,
+        "height": 2000
+      },
+      "url": "https://rwmanukau.co.nz/MKU36447",
+      "office": "manukau"
+    },
+    {
+      "id": 21080620,
+      "address": "13 Romney Place",
+      "suburb": "Manurewa",
+      "settlementDate": "2024-01-24",
+      "bed": 4,
+      "bath": 2,
+      "car": 2,
+      "photo": {
+        "url": "https://propertyphotos.vaultre.com.au/3596/74298973__1697593659-26159-CopyofCopyofUntitled30002000px3.png",
+        "width": 3000,
+        "height": 2000
+      },
+      "url": "https://rwmanukau.co.nz/MKU36338",
+      "office": "manukau"
+    },
+    {
+      "id": 20908285,
+      "address": "1/9 Oakland Avenue",
+      "suburb": "Papatoetoe",
+      "settlementDate": "2024-01-19",
+      "bed": 3,
+      "bath": 2,
+      "car": 1,
+      "photo": {
+        "url": "https://propertyphotos.vaultre.com.au/3596/74657566__1698120119-18452-CopyofCopyofUntitled30002000px5.png",
+        "width": 3000,
+        "height": 2000
+      },
+      "url": "https://rwmanukau.co.nz/MKU36359",
+      "office": "manukau"
+    },
+    {
+      "id": 10616649,
+      "address": "1 Ashmere Lane",
+      "suburb": "Weymouth",
+      "settlementDate": "2023-10-27",
+      "bed": 3,
+      "bath": 1,
+      "car": 1,
+      "photo": {
+        "url": "https://propertyphotos.vaultre.com.au/3596/68447986__1690322750-12250-2.png",
+        "width": 3000,
+        "height": 2000
+      },
+      "url": "https://rwmanukau.co.nz/MKU35730",
+      "office": "manukau"
+    },
+    {
+      "id": 19795858,
+      "address": "1/18 Plunket Avenue",
+      "suburb": "Papatoetoe",
+      "settlementDate": "2023-10-27",
+      "bed": 3,
+      "bath": 1,
+      "car": 2,
+      "photo": {
+        "url": "https://propertyphotos.vaultre.com.au/3596/68447988__1690322793-19049-3.png",
+        "width": 3000,
+        "height": 2000
+      },
+      "url": "https://rwmanukau.co.nz/MKU35670",
+      "office": "manukau"
+    },
+    {
+      "id": 20369643,
+      "address": "35 Wilmay Avenue",
+      "suburb": "Papatoetoe",
+      "settlementDate": "2023-10-20",
+      "bed": 3,
+      "bath": 2,
+      "car": null,
+      "photo": {
+        "url": "https://propertyphotos.vaultre.com.au/3596/70417299__1693794782-26674-CopyofCopyofUntitled30002000px2.png",
+        "width": 3000,
+        "height": 2000
+      },
+      "url": "https://rwmanukau.co.nz/MKU36180",
+      "office": "manukau"
+    },
+    {
+      "id": 19188749,
+      "address": "51 Grange Road",
+      "suburb": "Papatoetoe",
+      "settlementDate": "2023-10-10",
+      "bed": 3,
+      "bath": 2,
+      "car": 1,
+      "photo": {
+        "url": "https://propertyphotos.vaultre.com.au/3596/69517914__1691719013-14892-CopyofCopyofUntitled30002000px2.png",
+        "width": 3000,
+        "height": 2000
+      },
+      "url": "https://rwmanukau.co.nz/MKU35277",
+      "office": "manukau"
+    },
+    {
+      "id": 10602451,
+      "address": "20 Winsford Street",
+      "suburb": "Manurewa",
+      "settlementDate": "2023-08-23",
+      "bed": 3,
+      "bath": 1,
+      "car": null,
+      "photo": {
+        "url": "https://propertyphotos.vaultre.com.au/3596/66709071__1686700481-14154-CopyofUntitled30002000px7.png",
+        "width": 3000,
+        "height": 2000
+      },
+      "url": "https://rwmanukau.co.nz/MKU35347",
+      "office": "manukau"
+    },
+    {
+      "id": 14256796,
+      "address": "29 Sterling Avenue",
+      "suburb": "Manurewa East",
+      "settlementDate": "2023-08-15",
+      "bed": 3,
+      "bath": 1,
+      "car": null,
+      "photo": {
+        "url": "https://propertyphotos.vaultre.com.au/3596/68447966__1690322702-11902-1.png",
+        "width": 3000,
+        "height": 2000
+      },
+      "url": "https://rwmanukau.co.nz/MKU35703",
+      "office": "manukau"
+    },
+    {
+      "id": 13822838,
+      "address": "31 Sterling Avenue",
+      "suburb": "Manurewa East",
+      "settlementDate": "2023-07-25",
+      "bed": 4,
+      "bath": 1,
+      "car": 1,
+      "photo": {
+        "url": "https://propertyphotos.vaultre.com.au/3596/67088899__1687842303-4448-CopyofUntitled30002000px7.png",
+        "width": 3000,
+        "height": 2000
+      },
+      "url": "https://rwmanukau.co.nz/MKU35598",
+      "office": "manukau"
+    },
+    {
+      "id": 19585118,
+      "address": "26 Clifford Road",
+      "suburb": "Pukekohe",
+      "settlementDate": "2023-06-28",
+      "bed": 4,
+      "bath": 2,
+      "car": 3,
+      "photo": null,
+      "url": "https://rwmanukau.co.nz/MKU35506",
+      "office": "manukau"
+    },
+    {
+      "id": 18080466,
+      "address": "48 Winsford Street",
+      "suburb": "Manurewa",
+      "settlementDate": "2023-04-17",
+      "bed": 3,
+      "bath": 1,
+      "car": null,
+      "photo": {
+        "url": "https://propertyphotos.vaultre.com.au/3596/63475568__1676413447-27428-Untitled30002000px2.png",
+        "width": 3000,
+        "height": 2000
+      },
+      "url": "https://rwmanukau.co.nz/MKU34673",
+      "office": "manukau"
+    }
+  ],
+  "soldTotal": 65,
+  "offices": [
+    {
+      "office": "manukau"
+    },
+    {
+      "office": "mangere-bridge"
+    }
+  ],
+  "fetchedAt": "2026-12-15T08:00:09.566Z",
+  "summary": {
+    "totalSettled": "$59.3m",
+    "soldCount": 65,
+    "recent24Count": 37,
+    "recent24Value": "$36.7m",
+    "avg12m": "$979k",
+    "firstYear": "2023"
+  }
+}
