@@ -37,6 +37,14 @@ const SOLD_CARDS = 6;
  * web ID. Fix the record in VaultRE, then delete the entry here.
  */
 const HIDDEN_LISTINGS = new Set([]);
+/**
+ * Listings sold off market, by web ID. They have no public Ray White page, so
+ * the card says "Off market" and phones Aryaan instead of linking there.
+ */
+const OFF_MARKET_LISTINGS = new Set([
+  "MKU41905", // 1 Gillet Place, Botany Downs
+]);
+const PHONE = { display: "022 427 9226", href: "tel:+64224279226" };
 /** A fallback older than this makes the build shout. */
 const SNAPSHOT_MAX_AGE_DAYS = 7;
 
@@ -227,6 +235,9 @@ function withNzOffset(value) {
 
 const isUpcoming = (date) => Boolean(date) && new Date(date) > new Date();
 
+const webId = (l) => l.url?.split("/").pop();
+const isOffMarket = (l) => OFF_MARKET_LISTINGS.has(webId(l));
+
 /** The price line: the advertised price, else the method. */
 function priceLine(l) {
   if (l.displayPrice) return l.displayPrice;
@@ -258,16 +269,22 @@ function currentListingsHtml(listings, photoSrc) {
   const cards = listings
     .map((l, i) => {
       const delay = ["", " d1", " d2"][i % 3];
-      const open = l.url
+      const offMarket = isOffMarket(l);
+      const open = offMarket
+        ? `<a class="home reveal${delay}" href="${PHONE.href}">`
+        : l.url
         ? `<a class="home reveal${delay}" href="${esc(l.url)}" target="_blank" rel="noopener">`
         : `<article class="home reveal${delay}">`;
       const close = l.url ? `</a>` : `</article>`;
-      const price = isUpcoming(l.auctionDate)
+      const tag = offMarket ? "Off market" : isUnderOffer(l) ? "Under offer" : "For sale";
+      const price = offMarket
+        ? `Call Aryaan ${PHONE.display}`
+        : isUpcoming(l.auctionDate)
         ? `Auction ${AUCTION_SHORT.format(new Date(l.auctionDate))}`
         : priceLine(l);
 
       return `${open}
-          <div class="home__img${l.photo ? "" : " home__img--empty"}">${photoHtml(l, photoSrc)}<span class="${isUnderOffer(l) ? "tag--offer" : "tag--sale"}">${isUnderOffer(l) ? "Under offer" : "For sale"}</span></div>
+          <div class="home__img${l.photo ? "" : " home__img--empty"}">${photoHtml(l, photoSrc)}<span class="${tag === "Under offer" ? "tag--offer" : "tag--sale"}">${tag}</span></div>
           <div class="home__meta"><span class="price">${esc(price)}</span><span>${esc(specs(l))}</span></div>
           <h3>${esc(l.address)}</h3>
           <p>${esc(l.suburb)}</p>
@@ -374,10 +391,11 @@ async function listingPhoto(url, name) {
 
 const { data, source } = await loadData();
 data.current = data.current.filter((l) => {
-  const hidden = HIDDEN_LISTINGS.has(l.url?.split("/").pop());
+  const hidden = HIDDEN_LISTINGS.has(webId(l));
   if (hidden) console.warn(`[build] Hidden — ${l.address} is still for sale in VaultRE; update it there.`);
   return !hidden;
 });
+const onMarket = data.current.filter((l) => !isOffMarket(l));
 const stats = data.summary;
 for (const l of data.current) l.auctionDate = withNzOffset(l.auctionDate);
 
@@ -401,9 +419,9 @@ const replacements = {
   RECENT24_VALUE: stats.recent24Value,
   AVG_12M: stats.avg12m,
   FIRST_YEAR: stats.firstYear,
-  CURRENT_COUNT: String(data.current.length),
-  AUCTION_POINT: esc(auctionPoint(data.current)),
-  AUCTION_BANNER: auctionBannerHtml(data.current),
+  CURRENT_COUNT: String(onMarket.length),
+  AUCTION_POINT: esc(auctionPoint(onMarket)),
+  AUCTION_BANNER: auctionBannerHtml(onMarket),
   CURRENT_LISTINGS: currentListingsHtml(data.current, photoSrc),
   RECENT_SOLD: recentSoldHtml(recent, photoSrc),
 };

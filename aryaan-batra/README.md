@@ -47,7 +47,8 @@ spaces) are logged as `Check in VaultRE`, and left as they are for someone to fi
 at the source.
 
 To take a listing off the site while VaultRE still shows it for sale, add its web
-ID to `HIDDEN_LISTINGS` in `build.mjs`.
+ID to `HIDDEN_LISTINGS` in `build.mjs`. For an off-market listing, add it to
+`OFF_MARKET_LISTINGS` instead: its card says "Off market" and phones Aryaan.
 
 ## Sale prices
 
